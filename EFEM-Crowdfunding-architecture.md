@@ -1,6 +1,6 @@
 # Arquitectura de EFEM Crowdfunding
 
-Se explica la arquitectura y diseño de alto nivel de *EFEM Crowdfunding*, el cual parte del diseño de *Giveth* y *b4H* detallados en la sección de [análisis y diseño de Giveth y b4H](Giveth-b4H-architecture).
+Se explica la arquitectura y diseño de alto nivel de *EFEM Crowdfunding*, el cual parte del diseño de *Giveth* y *b4H* detallados en la sección de [análisis y diseño de Giveth y b4H](Giveth-b4H-analisis).
 
 La definición y especificación funcional de *EFEM Crowdfunding* son tratados en la [definición del producto](EFEM-Crowdfunding-definition). Se según se describe, el sistema cuenta con las siguientes entradas y salidas.
 

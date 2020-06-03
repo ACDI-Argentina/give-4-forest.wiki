@@ -1,10 +1,10 @@
 # Testing
 
-En este apartado se describen las pruebas realizadas sobre la plataforma de Crowdfunding según los casos de usos de cada actor mencionados en la [definción del producto](Definicion-producto).
+En este apartado se describen las pruebas realizadas sobre la plataforma de Crowdfunding según los casos de usos de cada actor mencionados en la [definción del producto](https://wiki.giveth.io/dapp/product-definition).
 
 ## <a name="testing-giver">Giver</a>
 
-Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-giver-usecase) de un *Giver*.
+Pruebas sobre los [casos de uso](https://wiki.giveth.io/dapp/product-definition#product-definition-fig-giver-usecase) de un *Giver*.
 
 - **Crear wallet**: Funciona
 - **Registrarse**: Funciona
@@ -22,7 +22,7 @@ Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-give
 
 ## <a name="testing-delegate">Delegate</a>
 
-Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-delegate-usecase) de un *Delegate*.
+Pruebas sobre los [casos de uso](https://wiki.giveth.io/dapp/product-definition#product-definition-fig-delegate-usecase) de un *Delegate*.
 
 - **Modificar DAC**: **No funciona. El botón de actualización queda deshabilitado.**
 - **Cancelar DAC**: **No aparece el botón.**
@@ -31,7 +31,7 @@ Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-dele
 
 ## <a name="testing-campaign-manager">Campaign Manager</a>
 
-Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-campaign-manager-usecase) de un *Campaign Manager*.
+Pruebas sobre los [casos de uso](https://wiki.giveth.io/dapp/product-definition#product-definition-fig-campaign-manager-usecase) de un *Campaign Manager*.
 
 - **Modificar Campaign**: Funciona
 - **Cancelar Campaign**: **No funciona. La cambia el estado.**
@@ -41,7 +41,7 @@ Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-camp
 
 ## <a name="testing-campaign-reviewer">Campaign Reviewer</a>
 
-Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-campaign-reviewer-usecase) de un *Campaign Reviewer*.
+Pruebas sobre los [casos de uso](https://wiki.giveth.io/dapp/product-definition#product-definition-fig-campaign-reviewer-usecase) de un *Campaign Reviewer*.
 
 - **Cancelar Campaign**: **No se encuentra el botón**.
 - **Aprobar Milestone completo**: Funciona.
@@ -50,14 +50,14 @@ Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-camp
 
 ## <a name="testing-milestone-manager">Milestone Manager</a>
 
-Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-milestone-manager-usecase) de un *Milestone Manager*.
+Pruebas sobre los [casos de uso](https://wiki.giveth.io/dapp/product-definition#product-definition-fig-milestone-manager-usecase) de un *Milestone Manager*.
 
 - **Marcar Milestone completado**: Funciona pero no se puede adjuntar pruebas porque arroja un error cuando se agrega un item. [Issue #6](https://github.com/ACDI-Argentina/efem-dapp-ui/issues/6).
 - **Cancelar Milestone**: **No se encuentra el botón**.
 
 ## <a name="testing-milestone-reviewer">Milestone Reviewer</a>
 
-Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-milestone-reviewer-usecase) de un *Milestone Reviewer*.
+Pruebas sobre los [casos de uso](https://wiki.giveth.io/dapp/product-definition#product-definition-fig-milestone-reviewer-usecase) de un *Milestone Reviewer*.
 
 - **Aprobar Milestone completado**: Funciona pero no se puede adjuntar pruebas porque arroja un error cuando se agrega un item. [Issue #6](https://github.com/ACDI-Argentina/efem-dapp-ui/issues/6).
 - **Rechazar Milestone completo**: **Permite hacerlo pero no impata el estado en la base de datos**.
@@ -65,6 +65,6 @@ Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-mile
 
 ## <a name="testing-milestone-recipient">Recipient</a>
 
-Pruebas sobre los [casos de uso](Definicion-producto#product-definition-fig-recipient-usecase) de un *Recipient*.
+Pruebas sobre los [casos de uso](https://wiki.giveth.io/dapp/product-definition#product-definition-fig-recipient-usecase) de un *Recipient*.
 
 - **Requerir pago de Milestone**: **El botón Colect pone el Milestone en estado Paid pero el pago en si se tiene  que hacer con el smart contract liquidpledging que no está completo**

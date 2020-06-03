@@ -43,7 +43,7 @@ Completar el perfil especificando nombre, email, foto y link de una red social.
 
 ## Crear una DAC
 
-Para crear una DAC, el usuario debe estar registrado y su *address* de la wallet debe encontrarse en la lista blanca de [Delegates](Definicion-producto#product-definition-delegate) (*efem-dapp-feathers/config/default.json -> delegateWhitelist*).
+Para crear una DAC, el usuario debe estar registrado y su *address* de la wallet debe encontrarse en la lista blanca de [Delegates](https://wiki.giveth.io/dapp/product-definition#product-definition-delegate) (*efem-dapp-feathers/config/default.json -> delegateWhitelist*).
 
 El usuario debe presionar el botón *Create a Fund*.
 
@@ -55,9 +55,9 @@ Completar el nombre, explicación, foto y enlace donde se encuentra la comunidad
 
 ## Crear una Campaign
 
-Para crear una Campaign, el usuario debe estar registrado y su *address* de la wallet debe encontrarse en la lista blanca de [Campaign Manager](Definicion-producto#product-definition-campaign-manager) (*efem-dapp-feathers/config/default.json -> projectOwnerWhitelist*).
+Para crear una Campaign, el usuario debe estar registrado y su *address* de la wallet debe encontrarse en la lista blanca de [Campaign Manager](https://wiki.giveth.io/dapp/product-definition#product-definition-campaign-manager) (*efem-dapp-feathers/config/default.json -> projectOwnerWhitelist*).
 
-También se requiere tener registrados usuarios en la lista blanca de [Campaign Reviewer](Definicion-producto#product-definition-campaign-reviewer) (*efem-dapp-feathers/config/default.json -> reviewerWhitelist*)
+También se requiere tener registrados usuarios en la lista blanca de [Campaign Reviewer](https://wiki.giveth.io/dapp/product-definition#product-definition-campaign-reviewer) (*efem-dapp-feathers/config/default.json -> reviewerWhitelist*)
 
 El usuario debe presionar el botón *Start a Campaign*.
 
@@ -65,11 +65,11 @@ Completar el nombre, explicación, foto y enlace donde se encuentra la comunidad
 
 ## Crear un Milestone
 
-Para crear un Milestone, el usuario debe estar registrado y su *address* de la wallet debe encontrarse en la lista blanca de [Campaign Manager](Definicion-producto#product-definition-campaign-manager) (*efem-dapp-feathers/config/default.json -> projectOwnerWhitelist*).
+Para crear un Milestone, el usuario debe estar registrado y su *address* de la wallet debe encontrarse en la lista blanca de [Campaign Manager](https://wiki.giveth.io/dapp/product-definition#product-definition-campaign-manager) (*efem-dapp-feathers/config/default.json -> projectOwnerWhitelist*).
 
-También se requiere tener registrados usuarios en la lista blanca de [Milestone Reviewer](Definicion-producto#product-definition-milestone-reviewer) (*efem-dapp-feathers/config/default.json -> reviewerWhitelist*)
+También se requiere tener registrados usuarios en la lista blanca de [Milestone Reviewer](https://wiki.giveth.io/dapp/product-definition#product-definition-milestone-reviewer) (*efem-dapp-feathers/config/default.json -> reviewerWhitelist*)
 
 El usuario debe ingresar a la Campaign y desde allí presionar el botón *Add Milestone*.
 
-Completar el nombre, explicación y foto. Además, debe seleccionarse un *Milestone Reviewer*. Debe completar la address RSK [Recipient](Definicion-producto#product-definition-recipient) a donde se enviarán los fondos una vez que el milestone sea completado. Por defecto es la address del usuario autenticado.
+Completar el nombre, explicación y foto. Además, debe seleccionarse un *Milestone Reviewer*. Debe completar la address RSK [Recipient](https://wiki.giveth.io/dapp/product-definition#product-definition-recipient) a donde se enviarán los fondos una vez que el milestone sea completado. Por defecto es la address del usuario autenticado.
 También debe definirse el monto máximo en moneda FIAT esperada para el Milestone.
