@@ -1,10 +1,12 @@
 **Introducción**
 * [Presentación](Home)
-**Crowdfunding***
+
+**Crowdfunding**
 * [Arquitectura](EFEM-Crowdfunding-architecture)
 * [Definición del producto](EFEM-Crowdfunding-definition)
 * [Smart Contract Crowdfunding](EFEM-Crowdfunding-contract)
 * [Capacitación](EFEM-Crowdfunding-capacitacion)
+
 **Giveth y b4H**
 * [Análisis de Giveth y b4H](Giveth-b4H-analisis)
 * [Instrucciones de uso de b4H](Giveth-b4H-instrucciones-uso)
