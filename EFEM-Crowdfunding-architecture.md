@@ -44,7 +44,7 @@ A continuación se visualiza el flujo de creación de una DAC.
 
 <a name="efem-crowdfunding-design-5">Figura 5</a>: **Flujo de creación de una DAC**
 
-La DAC es creada por un usuario registrado a través de la Dapp que se comunica con IPFS para subir la información y obtener el CID de la misma. Una vez que se tienen todos los datos de la DAC, incluido el CID de la información, los mismos son enviados al [Crowdfunding Smart Contract](EFEM-Crowdfunding-contract) para crear la DAC en la Blockchain de RSK.
+La DAC es creada por un usuario registrado a través de la Dapp que se comunica con IPFS para subir la información (JSON) y obtener el CID de la misma. Una vez que se tienen todos los datos de la DAC, incluido el CID de la información, los mismos son enviados al [Crowdfunding Smart Contract](EFEM-Crowdfunding-contract) para crear la DAC en la Blockchain de RSK.
 
 Una vez que la transacción es confirmada, se actualizan los datos en Dapp para presentar al usuario que la DAC ha sido creada en la Blockchain. Este procesamiento se realiza vinculando el *txHash* devuelto por la transacción y el *txHash* del evento de creación de la DAC.
 
