@@ -10,7 +10,7 @@ A continuación se visualizan los componentes que conforma el smart contract.
 
 Como se observa, existen 2 smart contracts que constituyen la funcionalidad de crowdfunding.
 
-- **Crowdfunding**: este es el smart contract principal, encargado de exponer servicios para registrar donaciones, transferir los fondos entre los presupuestos de las entidades y retirar los mismos del sistema. Mantiene como estado los datos de Dacs, Campaigns, Milestones, Presupuestos y Donaciones. Además expone servicios para la gestión de dichas entidades. Delega la implementación de los servicios en [librerías](https://solidity.readthedocs.io/en/v0.4.24/contracts.html#libraries) específicas según los datos tratados.
+- **Crowdfunding**: este es el smart contract principal, encargado de exponer servicios para registrar donaciones, transferir los fondos entre los presupuestos de las entidades y retirar los mismos del sistema. Mantiene como estado los datos de Dacs, Campaigns, Milestones, Presupuestos y Donaciones. Además expone servicios para la gestión de dichas entidades. Delega la implementación de los servicios en [librerías](https://solidity.readthedocs.io/en/v0.4.24/contracts.html#libraries) específicas según los datos tratados y reducir el bytecode por restricción [EIP 170](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-170.md).
 - **Vault**: permite registrar todos los fondos del smart contract *Crowdfunding*. Este smart contract no provee de servicios a los actores y puede ser únicamente utilizado por el smart contract principal.
 
 Ambos smart constracts son [AragonApp](https://hack.aragon.org/docs/aragonos-ref#aragonapp). El diseño de los mismos siguen los lineamientos de Aragon para que formen parte de las apps de una DAO.
