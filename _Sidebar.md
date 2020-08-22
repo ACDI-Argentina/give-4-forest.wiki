@@ -6,7 +6,9 @@
 * [Definición del producto](EFEM-Crowdfunding-definition)
 * [Smart Contract Crowdfunding](EFEM-Crowdfunding-contract)
 * [Instalación](EFEM-Crowdfunding-install)
+* [Diseño UI](EFEM-Crowdfunding-design-ui)
 * [Capacitación](EFEM-Crowdfunding-capacitacion)
+* [Releases](EFEM-Crowdfunding-releases)
 
 **Giveth y b4H**
 * [Análisis de Giveth y b4H](Giveth-b4H-analisis)

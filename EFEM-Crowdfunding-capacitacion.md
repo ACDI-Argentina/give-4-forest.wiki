@@ -48,3 +48,8 @@ En esta sección se listan las tecnologías de base utilizadas en el sistema:
 - Oráculos: https://medium.com/blockchain-academy-mexico/or%C3%A1culos-en-ethereum-implementaci%C3%B3n-en-un-smart-contract-21cd10969a25
 - RSK Oracles: https://blog.rsk.co/noticia/blockchain-oracles-linking-third-party-off-chain-information-with-smart-contracts/
 - Library: https://medium.com/aragondec/library-driven-development-in-solidity-2bebcaf88736
+
+### RSK
+
+- Checksum Address Encoding: https://github.com/rsksmart/RSKIPs/blob/master/IPs/RSKIP60.md
+- Address validator: https://address-validator.rsk.co
