@@ -5,6 +5,7 @@
 * [Arquitectura](EFEM-Crowdfunding-architecture)
 * [Definición del producto](EFEM-Crowdfunding-definition)
 * [Smart Contract Crowdfunding](EFEM-Crowdfunding-contract)
+* [Despliegue](EFEM-Crowdfunding-deploy)
 * [Instalación](EFEM-Crowdfunding-install)
 * [Diseño UI](EFEM-Crowdfunding-design-ui)
 * [Capacitación](EFEM-Crowdfunding-capacitacion)
