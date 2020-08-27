@@ -6,7 +6,7 @@ En esta sección de describe el despliegue de la aplicación en cada ambiente.
 
 El despliegue en el ambiente de Testing se visualiza a continuación:
 
-![Deploy Testing](images/deploy/deploy-testing.svg)
+![Deploy Testing](images/deploy/deploy-testing.png)
 
 Sobre *Google Cloud Platfrom* se cuenta con una máquina virtual utilizando el producto *Compute Engine*. Dicha VM tiene instalado *Docker* y *Docker Compose* para la ejecución de los contenedores.
 
