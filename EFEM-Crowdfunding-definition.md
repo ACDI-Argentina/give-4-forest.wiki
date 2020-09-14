@@ -131,3 +131,16 @@ Por último si un **Milestone es marcado como completado y el Reviewer no realiz
 ![Automatic Actions Usecase Diagram](images/product-definition/time-usecase.svg)
 
 <a name="product-definition-fig-recipient-usecase">Figura 11</a>: **Diagrama de casos de uso** se listan todas las [acciones automáticas](#product-definition-time).
+
+## Máquinas de estado
+
+![Milestone State Machine](images/product-definition/milestone-state-machine.svg)
+
+<a name="product-definition-fig-milestone-state-machine">Figura 12</a>: **Máquina de estados de milestone** estados posibles en los cuales puede encontrarse un milestone.
+
+A continuación se visualiza la máquina de estados de un milestone extendida con los grupos que tienen permitido para realizar las transiciones.
+
+
+![Milestone State Machine Roles](images/product-definition/milestone-state-machine-groups.svg)
+
+<a name="product-definition-fig-milestone-state-machine-groups">Figura 13</a>: **Máquina de estados de milestone con grupos** grupos permitidos para realizar las transiciones de estados de un milestone.
