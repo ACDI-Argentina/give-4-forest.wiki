@@ -138,7 +138,7 @@ Por último si un **Milestone es marcado como completado y el Reviewer no realiz
 
 <a name="product-definition-fig-milestone-state-machine">Figura 12</a>: **Máquina de estados de milestone** estados posibles en los cuales puede encontrarse un milestone.
 
-A continuación se visualiza la máquina de estados de un milestone extendida con los grupos que tienen permitido para realizar las transiciones.
+A continuación se visualiza la máquina de estados de un milestone extendida con los grupos que tienen permitido realizar las transiciones.
 
 
 ![Milestone State Machine Roles](images/product-definition/milestone-state-machine-groups.svg)
