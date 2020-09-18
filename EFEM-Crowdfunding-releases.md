@@ -6,7 +6,7 @@ En esta sección de se listan las especificaciones de las versiones liberada. La
 
 - @acdi/give4forests-dapp: [v1.0.0-alpha.2](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.0.0-alpha.2)
 - @acdi/give4forests-feathers: [v1.0.0-alpha.2](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.0.0-alpha.2)
-- @acdi/give4forests-crowdfunding-contract: [v1.0.0-alpha.2](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.0.0-alpha.2)
+- @acdi/give4forests-crowdfunding-contract: [v1.0.0-alpha.3](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.0.0-alpha.3)
 
 ```
 Aragon deploy
