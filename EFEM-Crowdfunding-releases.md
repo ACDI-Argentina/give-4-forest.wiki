@@ -2,6 +2,78 @@
 
 En esta sección de se listan las especificaciones de las versiones liberada. Las versiones son nonmbradas siguiendo la nomenclatura de [Semantic Versioning](https://semver.org/)
 
+## v1.0.0-alpha.2
+
+- @acdi/give4forests-dapp: [v1.0.0-alpha.2](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.0.0-alpha.2)
+- @acdi/give4forests-feathers: [v1.0.0-alpha.2](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.0.0-alpha.2)
+- @acdi/give4forests-crowdfunding-contract: [v1.0.0-alpha.2](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.0.0-alpha.2)
+
+```
+Aragon deploy
+ - Kernel Base: 0x54037FeB4849ff344fF1777b8eDC1542dEF39EAd
+ - ACL Base: 0xcbd37b00F16e653BF7E82e29590b91058cdd2219
+ - DAO: 0x7FE3cb7D74276205Bf6395181eB8B844C6f129e5     
+ - ACL: 0xe33621E2996ED2706C18b06B16292804627C57a3     
+Crowdfunding deploy
+ - Libraries
+   - Entity Lib: 0xf4D814458CB8be9b425E71B73Fea8D9f622209eD     
+   - Dac Lib: 0x056cDd3bb0FD133D9De10A648420C01C405184C1        
+   - Campaign Lib: 0xEDb7926c4Aa6CA7AbEFfBE875d92C195D07F3c13   
+   - Milestone Lib: 0xFA0aF1A710a3c15995DAe25e4CfD707BC9F543c4  
+   - Activity Lib: 0xE04512f6707C72Ca82a91F54cB3A0e46B1324093   
+   - Budget Lib: 0x708e4E0d5F71aDC04a590c68Eff5e6196aaE4e63     
+   - Donation Lib: 0xb4e12016e69b266cf19c788dCF1D3216C6EfdF18   
+   - Array Lib: 0x2A03277bBEec2929C4c48e6dAc36551b2eff301c
+ - Crowdfunding Base: 0xc630AF29F3f273E9C01223D41781b3594B3530a9
+ - Crowdfunding: 0x49733dF856718066Ca3eFA3a55B1Fa00c74C13de
+ - Vault Base: 0xAfA9EF788227c97956d95c1612Ba70dFBa7098fB
+ - Vault: 0x85BB62b4e4594aB3F946A3C993d699A7Ae79316a
+ - Set groups
+   - DELEGATE_ROLE
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - CAMPAIGN_MANAGER_ROLE
+       - Account2: 0xdEC19efEEf1962D82FfAA3FC8C9A8064BF5Bbe3c
+   - CAMPAIGN_REVIEWER_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account4: 0xd97f0f2b7a96099dB0863B8313D83086d1E01292
+       - Account5: 0x768C06E270491c03D86f5fC2B9E1ba9E837067eB
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - MILESTONE_MANAGER_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+   - MILESTONE_REVIEWER_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account4: 0xd97f0f2b7a96099dB0863B8313D83086d1E01292
+       - Account5: 0x768C06E270491c03D86f5fC2B9E1ba9E837067eB
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - RECIPIENT_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account4: 0xd97f0f2b7a96099dB0863B8313D83086d1E01292
+       - Account5: 0x768C06E270491c03D86f5fC2B9E1ba9E837067eB
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+ - Set permissions
+   - CREATE_DAC_ROLE
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - CREATE_CAMPAIGN_ROLE
+       - Account2: 0xdEC19efEEf1962D82FfAA3FC8C9A8064BF5Bbe3c
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - CREATE_MILESTONE_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - EXCHANGE_RATE_ROLE
+       - Deployer: 0x41ba2e6eF76ABFd57fC0DD03e696c711EC4002Ca
+   - TRANSFER_ROLE
+       - Crowdfunding: 0x49733dF856718066Ca3eFA3a55B1Fa00c74C13de
+ - ETH Exchange Rate
+ - Initialized
+```
+
+El smart contract de Crowdfunding puede explorarse desde [aquí](https://explorer.testnet.rsk.co/address/0x49733df856718066ca3efa3a55b1fa00c74c13de).
+
+Costo de deploy: 0.0016196326 RBTC; 17.69 USD (10.928 USD / RBTC)
+
+> Para el deploy de release se quitó la funcionalidad de *transferencia* porque el smart contract está al límite de tamaño. Este punto debe optimizarse.
+
+
 ## v1.0.0-alpha.1
 
 - @acdi/give4forests-dapp: v1.0.0-alpha.1
@@ -64,7 +136,7 @@ Crowdfunding deploy
        - Crowdfunding: 0x8baf2C0AFB7c4e8baa9890982669d73307706610
  - ETH Exchange Rate
  - Initialized
- ```
+```
 
 El smart contract de Crowdfunding puede explorarse desde [aquí](https://explorer.testnet.rsk.co/address/0x8baf2c0afb7c4e8baa9890982669d73307706610).
 
