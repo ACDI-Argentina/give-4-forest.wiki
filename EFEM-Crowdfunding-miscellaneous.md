@@ -10,6 +10,6 @@ La conversión de RBTC / USD y veceversa se realiza teniendo de referencia la eq
 
 Por ejemplo: 1 RBTC = 100 USD (10000 centavos USD)
 
-1 RBTC      = 1000000000000000000 Wei
-100 USD     = 10000 * 0.01 USD
-0.01 USD    = 100000000000000 Wei
+- 1 RBTC      = 1000000000000000000 Wei
+- 100 USD     = 10000 * 0.01 USD
+- 0.01 USD    = 100000000000000 Wei
