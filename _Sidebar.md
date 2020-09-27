@@ -9,6 +9,7 @@
 * [Instalación](EFEM-Crowdfunding-install)
 * [Diseño UI](EFEM-Crowdfunding-design-ui)
 * [Capacitación](EFEM-Crowdfunding-capacitacion)
+* [Miscelaneo](EFEM-Crowdfunding-misellaneous)
 * [Releases](EFEM-Crowdfunding-releases)
 
 **Giveth y b4H**
