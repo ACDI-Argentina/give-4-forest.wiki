@@ -16,4 +16,4 @@ El nodo *IPFS* se utiliza como Gateway de la *Dapp* en el browser. Para asegurar
 
 No se cuenta con un nodo propio de la Blockchain de *RSK*, sino que se utiliza el nodo público de la red *Testnet* accesible desde https://public-node.testnet.rsk.co.
 
-Dapp: http://35.239.193.190
+Dapp: http://34.122.49.162
