@@ -58,7 +58,7 @@ SERVICE_NAME=efem-dapp
 docker stop ${SERVICE_NAME} && docker rm ${SERVICE_NAME}
 cd ${EFEM_ARTIFACTS_PATH}
 docker-compose -f docker-compose.yml -f docker-compose.staging.yml up -d ${SERVICE_NAME}
-
+```
 
 
 
