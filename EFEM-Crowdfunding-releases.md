@@ -2,6 +2,73 @@
 
 En esta sección de se listan las especificaciones de las versiones liberada. Las versiones son nonmbradas siguiendo la nomenclatura de [Semantic Versioning](https://semver.org/)
 
+## v1.0.0-alpha.3
+
+- @acdi/give4forests-dapp: [v1.0.0-alpha.3](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.0.0-alpha.3)
+- @acdi/give4forests-feathers: [v1.0.0-alpha.3](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.0.0-alpha.3)
+- @acdi/give4forests-crowdfunding-contract: [v1.0.0-alpha.4](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.0.0-alpha.4)
+
+```
+Aragon deploy
+ - Kernel Base: 0xCDB3158926Cd29Db11A087EF1C6bc476373d7088
+ - ACL Base: 0x93AB3bcEcA922d9732128162C931E456B61c53Af
+ - DAO: 0x6F036477a7E42160EC5e3aC5596e4E2ff902461e
+ - ACL: 0xF8D4d03bFCB9995d984b96FFb3405b6cE4fDaAb2
+Crowdfunding deploy
+ - Libraries
+   - Entity Lib: 0x9c2E36c2abC397aaAf4B50e56b294cCf1ad477ac
+   - Dac Lib: 0xA7B5D3DdE147F9Faa20B25a95C72F95A513398Be
+   - Campaign Lib: 0x285511e7eFDB70F6978Da91a88e09eb5b475ceAb
+   - Milestone Lib: 0xbe062213E4A9A33C0f51BCCEdB63d7a089755C1C
+   - Activity Lib: 0x5D3072DAE6186119E07A7747af8Ed40d36cC99a7
+   - Donation Lib: 0xc0C865D33Ec18772ACAb26ea6257308Cda49790D
+   - Array Lib: 0x4860eee22Fc1Dc25564499eB15deBdaB9a12537C
+ - Crowdfunding Base: 0xe943957C683Ffda33e1b8f436A0f0bDf334B76F5
+ - Crowdfunding: 0x1f072b8B9ec6C6E8640E2e40Ec233AEe0ACD4Be6
+ - Vault Base: 0xdD221F6712C94A5239BF2AE6F65D7aEB07ad9cfE
+ - Vault: 0xDA16EF5aF0ACfA9396d0704452A9260D3CD13dfb
+ - Set groups
+   - DELEGATE_ROLE
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - CAMPAIGN_MANAGER_ROLE
+       - Account2: 0xdEC19efEEf1962D82FfAA3FC8C9A8064BF5Bbe3c
+   - CAMPAIGN_REVIEWER_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account4: 0xd97f0f2b7a96099dB0863B8313D83086d1E01292
+       - Account5: 0x768C06E270491c03D86f5fC2B9E1ba9E837067eB
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - MILESTONE_MANAGER_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+   - MILESTONE_REVIEWER_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account4: 0xd97f0f2b7a96099dB0863B8313D83086d1E01292
+       - Account5: 0x768C06E270491c03D86f5fC2B9E1ba9E837067eB
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - RECIPIENT_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account4: 0xd97f0f2b7a96099dB0863B8313D83086d1E01292
+       - Account5: 0x768C06E270491c03D86f5fC2B9E1ba9E837067eB
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+ - Set permissions
+   - CREATE_DAC_ROLE
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - CREATE_CAMPAIGN_ROLE
+       - Account2: 0xdEC19efEEf1962D82FfAA3FC8C9A8064BF5Bbe3c
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - CREATE_MILESTONE_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - EXCHANGE_RATE_ROLE
+       - Deployer: 0x41ba2e6eF76ABFd57fC0DD03e696c711EC4002Ca
+   - ENABLE_TOKEN_ROLE
+       - Deployer: 0x41ba2e6eF76ABFd57fC0DD03e696c711EC4002Ca
+   - TRANSFER_ROLE
+       - Crowdfunding: 0x1f072b8B9ec6C6E8640E2e40Ec233AEe0ACD4Be6
+ - ETH Exchange Rate
+ - Enable ETH (RBTC)
+ - Initialized
+```
+
 ## v1.0.0-alpha.2
 
 - @acdi/give4forests-dapp: [v1.0.0-alpha.2](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.0.0-alpha.2)
