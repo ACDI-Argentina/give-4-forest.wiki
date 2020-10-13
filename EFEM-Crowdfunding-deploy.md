@@ -41,6 +41,8 @@ docker push ${IMAGE_NAME}:latest
 
 
 ### Actualización de la imagen en el entorno destino (staging)
+Nos conectamos por ssh a la VM destino, y hacemos lo siguiente
+
 Obtenemos la nueva imagen:
 ```
 docker pull acdi/give4forests-dapp:latest
