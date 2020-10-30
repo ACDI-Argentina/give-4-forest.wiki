@@ -1,12 +1,10 @@
-Integración con Oráculos
-
 ### Introducción 
 Para obtener las cotizaciones de los tokens Efem hace uso de oráculos. Estos mismos constan de una parte on-chain conformada por un conjuntos de smart contracts, y una parte de off-chain, que son programas que recolectan datos del mundo exterior y se los comunican a los smart contracts. Debido a su parte off-chain son un componente crítico con respecto a la seguridad de muchos sistemas basados en blockchain. Cómo la implementación de un oráculo completamente descentralizado y seguro llevaria una cantidad considerable de tiempo, se optó por utilizar uno provisto por Money On Chain. A continuación se detalla como se llevo adelante dicha implementación.
 
 ### Interacción entre componentes
 El smart contract de Crowdfunding delega la función de obtener las cotizaciones de los tokens al smart contract ExchangeRateProvider,
 en el siguiente diagrama se muestra la secuencia de interacciones entre los smart contracts de Efem y otros externos.
-[Diagramaensvg]
+![Oraculos-crowdfunding](https://user-images.githubusercontent.com/32737769/97764144-67bd5f00-1aec-11eb-818a-250ffce09538.png)
 
 El ExchangeRateProvider actua como un intermediario con los proveedores reales de precios. Esto nos permite aislar al smart contract de Crowdfunding de cambios en las interfaces de los providers y de los distintos formatos que pueden proporcionar los proveedores.Una vez que obtiene las cotizaciones,se encarga de realizar las conversiones necesarias para devolverselas a Crowdfunding en un formato uniforme.
 
