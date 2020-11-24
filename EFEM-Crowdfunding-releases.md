@@ -3,7 +3,7 @@
 En esta sección de se listan las especificaciones de las versiones liberada. Las versiones son nonmbradas siguiendo la nomenclatura de [Semantic Versioning](https://semver.org/)
 
 ## v1.0.0-alpha.4
-
+```
 Aragon deploy
  - Kernel Base: 0xcf7A0dA06A507719e8C3cA62Edeb10df959e9e64
  - ACL Base: 0x5C5a36fd2Ee7875999a69E9693cc1b4Aa8cB96B1
@@ -64,7 +64,7 @@ Crowdfunding deploy
    - ExchangeRateProvider: 0x774260455CEcbe0e868f455E129fA253ada5506c
  - Enable ETH (RBTC)
  - Initialized
-
+```
 
 ## v1.0.0-alpha.3
 
