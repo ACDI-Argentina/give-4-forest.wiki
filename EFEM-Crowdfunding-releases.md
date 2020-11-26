@@ -9,24 +9,26 @@ En esta sección de se listan las especificaciones de las versiones liberada. La
 - @acdi/give4forests-crowdfunding-contract: [v1.0.0-alpha.5](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.0.0-alpha.5)
 
 ```
+All contracts have already been compiled, skipping compilation.
+[2020-11-26T00:16:59.671Z] Deploying on rskTestnet...
 Aragon deploy
- - Kernel Base: 0xcf7A0dA06A507719e8C3cA62Edeb10df959e9e64
- - ACL Base: 0x5C5a36fd2Ee7875999a69E9693cc1b4Aa8cB96B1
- - DAO: 0x76D6128fB8CA1600C6Cb9Ca8F02d0AF639963Ab1
- - ACL: 0x606834c1F62662cB1755d2466225Bbfc0c6baeA0
+ - Kernel Base: 0xFabE189A786f172F9523aA758a3AeF3cA1571aE9
+ - ACL Base: 0x96B2f1576Db1F82109EE76F9d746a64c306Ad529
+ - DAO: 0x90bD67De40647f2BcC42b084C263A3477E5cab74
+ - ACL: 0x203640bf6bC083d6F86234f7808a9106EC3C8600
 Crowdfunding deploy
  - Libraries
-   - Entity Lib: 0x0431774F115374d50ADA1D497D9c3B73729211C8
-   - Dac Lib: 0x89c140A0A3a6F0340247F284009199513ba9Aa2E
-   - Campaign Lib: 0x5f368e5Cffc6C24EB25B9009554FDc7E4dDC82B5
-   - Milestone Lib: 0x5eA23df383Ebd981d31Aa6A450554CCb93eF1e3E
-   - Activity Lib: 0x1CD5cBaCBbdC61042c8273FDB2fA68D718321761
-   - Donation Lib: 0xf5a2cffe038289dc310681a9F7937a84D28a1bF5
-   - Array Lib: 0xFcb9C3370A9D6fe7ddD4Eb4520db24f07acb98bf
- - Crowdfunding Base: 0x94486AE373A4433B49ABC57Cff78325BB14e17B5
- - Crowdfunding: 0xf04AF9F96BF1E276556cb9e3C4874FBB05F96e92
- - Vault Base: 0xCF99710e9d5821782626E917C6ad0fc014E0Ce92
- - Vault: 0x85D2f6e09263Ba5bE59694e6FE9c9f2830F9C4fA
+   - Entity Lib: 0x7632D18df86Bc9785dd06B843d589695180Af142
+   - Dac Lib: 0x9d6261D2e324967bb5130B10d626A3B080AEafBc
+   - Campaign Lib: 0x014215B7b6d6dFE510827E91A4E09E2caa65392a
+   - Milestone Lib: 0x326e634AdC71f01A898CD3D5341fd7d88c56cd2c
+   - Activity Lib: 0xfeaFEc1B7c42dc713a2289A2626BF389a45ede1B
+   - Donation Lib: 0x03a9097612FfD93f1c07F05Ad1c168A930694a7E
+   - Array Lib: 0xd7Fa5359f2F913587dC2D9473b89b9B5E6A6CB48
+ - Crowdfunding Base: 0x8B5C7bfb31f86bd44b828d37571f95F48Ec55bCe
+ - Crowdfunding: 0xD647aA8c594423c45F5A96d29b653f5d961974CA
+ - Vault Base: 0x64b2D854A8CB47f230fE066FA7773ac520429290
+ - Vault: 0x6eB0B46Cfd8ff25e78908EeaD8e255F20fea912a
  - Set groups
    - DELEGATE_ROLE
        - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
@@ -64,9 +66,9 @@ Crowdfunding deploy
    - ENABLE_TOKEN_ROLE
        - Deployer: 0x41ba2e6eF76ABFd57fC0DD03e696c711EC4002Ca
    - TRANSFER_ROLE
-       - Crowdfunding: 0xf04AF9F96BF1E276556cb9e3C4874FBB05F96e92
+       - Crowdfunding: 0xD647aA8c594423c45F5A96d29b653f5d961974CA
  - ETH Exchange Rate
-   - ExchangeRateProvider: 0x774260455CEcbe0e868f455E129fA253ada5506c
+   - ExchangeRateProvider: 0x3C8e48cF9d14696E4cB0a4a98c2f87dD3aB6C043
  - Enable ETH (RBTC)
  - Initialized
 ```
