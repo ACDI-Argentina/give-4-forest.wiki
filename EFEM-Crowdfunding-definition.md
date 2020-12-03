@@ -144,3 +144,14 @@ A continuación se visualiza la máquina de estados de un milestone extendida co
 ![Milestone State Machine Roles](images/product-definition/milestone-state-machine-groups.svg)
 
 <a name="product-definition-fig-milestone-state-machine-groups">Figura 13</a>: **Máquina de estados de milestone con grupos** grupos permitidos para realizar las transiciones de estados de un milestone.
+
+## KYC
+
+Como política de *Know Your Client* se requere los datos de identificación de los usuarios que cumplan alguno de los siguientes roles en la aplicación: *Delegate*, *Campaign Manager*, *Campaign Reviewer*, *Milestone Manager*, *Milestone Reviewer* o *Recipient*. Los datos requeridos son:
+ - RSK address
+ - Nombre y apellido
+ - Email
+ - Foto
+ - Link a una red social
+
+Los usuarios donantes (*Giver*) no son identificados con sus datos personales, sino que únicamente se registra su RSK address junto con los datos de la donación. Si la donación es de un monto superior a 10.000 USD entonces se requieren los personales del usuario donante, mencionados anteriormente para los demás roles. 
