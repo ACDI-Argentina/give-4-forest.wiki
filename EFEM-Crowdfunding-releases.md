@@ -2,16 +2,18 @@
 
 En esta sección de se listan las especificaciones de las versiones liberada. Las versiones son nonmbradas siguiendo la nomenclatura de [Semantic Versioning](https://semver.org/)
 
-##
+## v1.0.0-beta.3
 
+URL: https://beta.give4forest.org
+
+- @acdi/give4forests-dapp: [v1.0.0-beta.3](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.0.0-beta.3)
+- @acdi/give4forests-feathers: [v1.0.0-beta.3](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.0.0-beta.3)
+- @acdi/give4forests-crowdfunding-contract: [v1.0.0-beta.3](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.0.0-beta.3)
+
+```
 All contracts have already been compiled, skipping compilation.
 [2021-02-21T16:21:40.513Z] Deploying on rskTestnet...
-Aragon deploy
 Aragon DAO deploy
- - Kernel Base: 0x5bee5be65121dEd9f9F66eFeA4a30f53c877C983
- - ACL Base: 0x992e2E93e8168f01De6c41903cF0869f48DCe1F4
- - DAO: 0x81Da58ccfB23224d625161aCC448cda315729923
- - ACL: 0xe236318f78668B3D697ACEE1bB7FDe6e8828DB5F
  - Kernel Base: 0x5bee5be65121dEd9f9F66eFeA4a30f53c877C983
  - ACL Base: 0x992e2E93e8168f01De6c41903cF0869f48DCe1F4
  - DAO: 0x81Da58ccfB23224d625161aCC448cda315729923
@@ -73,6 +75,7 @@ Crowdfunding deploy
    - ExchangeRateProvider: 0x79cee0644EdEc23191Dd41db2B7020FB83bE2899
  - Enable ETH (RBTC)
  - Initialized
+```
 
 ## v1.0.0-beta.2
 
