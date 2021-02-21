@@ -11,6 +11,7 @@
 * [Capacitación](EFEM-Crowdfunding-capacitacion)
 * [Miscelaneo](EFEM-Crowdfunding-miscellaneous)
 * [Releases](EFEM-Crowdfunding-releases)
+* [Datos de entidades](EFEM-Crowdfunding-entity-data)
 
 **Giveth y b4H**
 * [Análisis de Giveth y b4H](Giveth-b4H-analisis)
