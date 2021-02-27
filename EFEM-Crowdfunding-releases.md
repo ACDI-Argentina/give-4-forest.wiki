@@ -4,6 +4,10 @@ En esta sección de se listan las especificaciones de las versiones liberada. La
 
 ## v1.0.0
 
+- @acdi/give4forests-dapp: [v1.0.0](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.0.0)
+- @acdi/give4forests-feathers: [v1.0.0](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.0.0)
+- @acdi/give4forests-crowdfunding-contract: [v1.0.0](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.0.0)
+
 ```
 All contracts have already been compiled, skipping compilation.
 [2021-02-26T23:05:14.329Z] Deploying on rskMainnet...
