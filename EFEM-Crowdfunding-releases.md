@@ -2,6 +2,87 @@
 
 En esta sección de se listan las especificaciones de las versiones liberada. Las versiones son nonmbradas siguiendo la nomenclatura de [Semantic Versioning](https://semver.org/)
 
+## v1.0.0
+
+```
+All contracts have already been compiled, skipping compilation.
+[2021-02-26T23:05:14.329Z] Deploying on rskMainnet...
+Aragon DAO deploy
+ - Kernel Base: 0x428ea14BEA4f68a7659bc0962B0F77eC23626D27
+ - ACL Base: 0x9B2d3436AC6a9D8c19b543CA10c05Da7bF96aEdf
+ - DAO: 0xd598F0116dd8c36b4E2aEcF7ac54553E93bD340A
+ - ACL: 0x1fE3a70Fec6B6eF8A289eACD964E6A45d6EbFEfD
+Crowdfunding deploy
+ - Libraries
+   - Array Lib: 0x71cD4E418d84494dd3430dcB52e0a6156E2C9600
+   - Entity Lib: 0x7E07dCd98CA3140ae884C711Cec34D3B0545BF51
+   - Dac Lib: 0x3CC26cf808A46d6aCCf11A6d6928193ff6403167
+   - Campaign Lib: 0x2ea6dbb4E6DbC0F87a8CD0B8dC22894fBC96af2A
+   - Milestone Lib: 0xCc7ECF4058255B338640dA6F319EEd0b5d70a0EC
+   - Activity Lib: 0x2Dec5258D6177de8A886AF3DF3ef9f9e12B80222
+   - Donation Lib: 0x7aA170dB95101C902C629aAf77Bd711950508Ec9
+ - Crowdfunding Base: 0x511Dd60B15CF2053fACC428A5A056293d97BD793
+ - Crowdfunding: 0xfC8bc94Bb3aBc39bed5f5a572CeDe72Df0D498a4
+ - Vault Base: 0x2353D8cEb24B68baDcdb832829C8E5eC17735E6E
+ - Vault: 0xd2107E1BF903A8ae90dC4ece7025E23c412215d3
+ - Set groups
+   - DELEGATE_ROLE
+       - Account1: 0x42378fEad5534DbAFf26E7Fc10d24Cb9C6648b1e
+   - CAMPAIGN_MANAGER_ROLE
+       - Account2: 0x9048F048d6b9Bb99Df1ad1121400e05802F9Ce9d
+   - CAMPAIGN_REVIEWER_ROLE
+       - Account3: 0x81519F8C093959db4A79D8364addad12dD9E853A
+       - Account4: 0xD8C94aDaa7FC0cF79D0C86f2b4102Ce48A68B130
+       - Account5: 0x921b37BA0E0e23db6521c90f481aA38Fe6b7B4b1
+       - Account1: 0x42378fEad5534DbAFf26E7Fc10d24Cb9C6648b1e
+   - MILESTONE_MANAGER_ROLE
+       - Account3: 0x81519F8C093959db4A79D8364addad12dD9E853A
+   - MILESTONE_REVIEWER_ROLE
+       - Account3: 0x81519F8C093959db4A79D8364addad12dD9E853A
+       - Account4: 0xD8C94aDaa7FC0cF79D0C86f2b4102Ce48A68B130
+       - Account5: 0x921b37BA0E0e23db6521c90f481aA38Fe6b7B4b1
+       - Account1: 0x42378fEad5534DbAFf26E7Fc10d24Cb9C6648b1e
+   - RECIPIENT_ROLE
+       - Account3: 0x81519F8C093959db4A79D8364addad12dD9E853A
+       - Account4: 0xD8C94aDaa7FC0cF79D0C86f2b4102Ce48A68B130
+       - Account5: 0x921b37BA0E0e23db6521c90f481aA38Fe6b7B4b1
+       - Account1: 0x42378fEad5534DbAFf26E7Fc10d24Cb9C6648b1e
+ - Set permissions
+   - CREATE_DAC_ROLE
+       - Account1: 0x42378fEad5534DbAFf26E7Fc10d24Cb9C6648b1e
+   - CREATE_CAMPAIGN_ROLE
+       - Account2: 0x9048F048d6b9Bb99Df1ad1121400e05802F9Ce9d
+       - Account1: 0x42378fEad5534DbAFf26E7Fc10d24Cb9C6648b1e
+   - CREATE_MILESTONE_ROLE
+       - Account3: 0x81519F8C093959db4A79D8364addad12dD9E853A
+       - Account1: 0x42378fEad5534DbAFf26E7Fc10d24Cb9C6648b1e
+       - Account2: 0x9048F048d6b9Bb99Df1ad1121400e05802F9Ce9d
+   - EXCHANGE_RATE_ROLE
+   - SET_EXCHANGE_RATE_PROVIDER
+       - Deployer: 0x60Fcf72766F805c04B272796EF1B0B7c4D051c46
+   - CREATE_DAC_ROLE
+       - Account1: 0x42378fEad5534DbAFf26E7Fc10d24Cb9C6648b1e
+   - CREATE_CAMPAIGN_ROLE
+       - Account2: 0x9048F048d6b9Bb99Df1ad1121400e05802F9Ce9d
+       - Account1: 0x42378fEad5534DbAFf26E7Fc10d24Cb9C6648b1e
+   - CREATE_MILESTONE_ROLE
+       - Account3: 0x81519F8C093959db4A79D8364addad12dD9E853A
+       - Account1: 0x42378fEad5534DbAFf26E7Fc10d24Cb9C6648b1e
+       - Account2: 0x9048F048d6b9Bb99Df1ad1121400e05802F9Ce9d
+   - EXCHANGE_RATE_ROLE
+   - SET_EXCHANGE_RATE_PROVIDER
+       - Deployer: 0x60Fcf72766F805c04B272796EF1B0B7c4D051c46
+   - ENABLE_TOKEN_ROLE
+       - Deployer: 0x60Fcf72766F805c04B272796EF1B0B7c4D051c46
+   - TRANSFER_ROLE
+       - Crowdfunding: 0xfC8bc94Bb3aBc39bed5f5a572CeDe72Df0D498a4
+ - ETH Exchange Rate
+   - MoCState: 0xb9C42EFc8ec54490a37cA91c423F7285Fa01e257
+   - ExchangeRateProvider: 0xc989180987c1Fa22cB023Ee084C55B150247aC9E
+ - Enable ETH (RBTC)
+ - Initialized
+```
+
 ## v1.0.0-beta.3
 
 URL: https://beta.give4forest.org
@@ -9,6 +90,161 @@ URL: https://beta.give4forest.org
 - @acdi/give4forests-dapp: [v1.0.0-beta.3](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.0.0-beta.3)
 - @acdi/give4forests-feathers: [v1.0.0-beta.3](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.0.0-beta.3)
 - @acdi/give4forests-crowdfunding-contract: [v1.0.0-beta.3](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.0.0-beta.3)
+
+### Deploy 3
+
+```
+All contracts have already been compiled, skipping compilation.
+[2021-02-25T17:52:41.742Z] Deploying on rskTestnet...
+Aragon DAO deploy
+ - Kernel Base: 0x954e6d36aD7B610Efb8237f6425D14f32eE7262A
+ - ACL Base: 0x99feEa8fBD49456bee268D259aa141784C5dF845
+ - DAO: 0x4dBD7eCfd0f6b792b4336e46C696C9164f4f75b7
+ - ACL: 0x599e06F85C2b6bE08206F689a35F706def0Bd103
+Crowdfunding deploy
+ - Libraries
+   - Array Lib: 0xBF39fbFc22C0A00963dB3ED1729732165567FFc1
+   - Entity Lib: 0x5A8161bc9724828a5e01BB5620e48Cc342C39616
+   - Dac Lib: 0xA87903C1537482c43b3E76Dc06a6B3A61B170F1e
+   - Campaign Lib: 0xF52909b1c703142eaDf568A2b262982eb16882d4
+   - Milestone Lib: 0xC8Fb1e0e04AB94d6C46c72e60538f42d6525C9aF
+   - Activity Lib: 0x152c8F248254D76947D1585A3Aaa4A4b0515076D
+   - Donation Lib: 0x57B654e72c9ED35dE3DEda574f5C1A682a55C36e
+ - Crowdfunding Base: 0x2E6fAE9D4382ED9d2487Fd7AA2938b0b20332275
+ - Crowdfunding: 0xf4876AC9F3B8e1a5fe77C1CDFa230e5ba414464c
+ - Vault Base: 0x4191D7da12a345Cb5C1Ae7dcd2Bf9439B5e0AbC7
+ - Vault: 0xF36AC1f9b45EfA23206e580fD22dc23056933bC0
+ - Set groups
+   - DELEGATE_ROLE
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - CAMPAIGN_MANAGER_ROLE
+       - Account2: 0xdEC19efEEf1962D82FfAA3FC8C9A8064BF5Bbe3c
+   - CAMPAIGN_REVIEWER_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account4: 0xd97f0f2b7a96099dB0863B8313D83086d1E01292
+       - Account5: 0x768C06E270491c03D86f5fC2B9E1ba9E837067eB
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - MILESTONE_MANAGER_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+   - MILESTONE_REVIEWER_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account4: 0xd97f0f2b7a96099dB0863B8313D83086d1E01292
+       - Account5: 0x768C06E270491c03D86f5fC2B9E1ba9E837067eB
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - RECIPIENT_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account4: 0xd97f0f2b7a96099dB0863B8313D83086d1E01292
+(node:27028) UnhandledPromiseRejectionWarning: TypeError: this.removeListener is not a function
+    at Object.receipt (C:\dev\acdi\project\efem-aragon-apps\apps\crowdfunding\node_modules\@nomiclabs\truffle-contract\lib\handlers.js:141:10)
+    at Function.start (C:\dev\acdi\project\efem-aragon-apps\apps\crowdfunding\node_modules\@nomiclabs\truffle-contract\lib\override.js:49:24)
+(node:27028) UnhandledPromiseRejectionWarning: Unhandled promise rejection. This error originated either by throwing inside of an async function without a catch block, or by rejecting a promise which was not handled with .catch(). (rejection id: 2658)
+(node:27028) [DEP0018] DeprecationWarning: Unhandled promise rejections are deprecated. In the future, promise rejections that are not handled will terminate the Node.js process with a non-zero exit code.
+       - Account5: 0x768C06E270491c03D86f5fC2B9E1ba9E837067eB
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+ - Set permissions
+   - CREATE_DAC_ROLE
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - CREATE_CAMPAIGN_ROLE
+       - Account2: 0xdEC19efEEf1962D82FfAA3FC8C9A8064BF5Bbe3c
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - CREATE_MILESTONE_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+       - Account2: 0xdEC19efEEf1962D82FfAA3FC8C9A8064BF5Bbe3c
+   - EXCHANGE_RATE_ROLE
+   - SET_EXCHANGE_RATE_PROVIDER
+       - Deployer: 0x41ba2e6eF76ABFd57fC0DD03e696c711EC4002Ca
+   - ENABLE_TOKEN_ROLE
+       - Deployer: 0x41ba2e6eF76ABFd57fC0DD03e696c711EC4002Ca
+   - TRANSFER_ROLE
+       - Crowdfunding: 0xf4876AC9F3B8e1a5fe77C1CDFa230e5ba414464c
+ - ETH Exchange Rate
+   - MoCState: 0x0adb40132cB0ffcEf6ED81c26A1881e214100555
+   - ExchangeRateProvider: 0x2a530e9517503362ce62aabF9Df83f5400F7e99c
+ - Enable ETH (RBTC)
+ - Initialized
+```
+### Deploy 2
+
+```
+All contracts have already been compiled, skipping compilation.
+[2021-02-24T12:27:56.752Z] Deploying on rskTestnet...
+Aragon DAO deploy
+ - Kernel Base: 0x31044aC8Abd61504703E5C66e87a63547FC97c7d
+ - ACL Base: 0xFa0740c39260834634cED9cf09F4A9040EA42544
+ - DAO: 0xc7C56fdfD7884bdFe75084Af70EE110f790125cf
+ - ACL: 0x55386032e5a5D6018962132bb2D9D98718B288E3
+Crowdfunding deploy
+ - Libraries
+   - Array Lib: 0x150691EBB19CC0AC68e753353A824D7c1d9fd59C
+   - Entity Lib: 0x1a2353184738346b372113332066afe9B9cE58Ee
+   - Dac Lib: 0x26b6Ed190dbC5f8d40dF3C8a55EbB4BA092d3B74
+   - Campaign Lib: 0x13B878Eca51a7D409d782a4Ed3cf422794153a35
+   - Milestone Lib: 0x9CF9e46662c8E336093d1BDE2aFefDe75B516003
+   - Activity Lib: 0xAB7Af8E33F99b8eDA6fAe8e05911b80450258251
+   - Donation Lib: 0x7a12713C98d1D7D9aaF313692261712EbF28Ba53
+ - Crowdfunding Base: 0x0D52D2141021CDb4Cd938b4bF9533c0a87341d14
+ - Crowdfunding: 0x0d6e8a5E84dcb19cDF4eC17829Bc2907e7869f21
+ - Vault Base: 0xaf39c56E826dE4E1af277Ea5b6A19c662CEdfb82
+ - Vault: 0xFd7f748af4b0b80Cc9c5EC5586172d4979738462
+ - Set groups
+   - DELEGATE_ROLE
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - CAMPAIGN_MANAGER_ROLE
+       - Account2: 0xdEC19efEEf1962D82FfAA3FC8C9A8064BF5Bbe3c
+   - CAMPAIGN_REVIEWER_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account4: 0xd97f0f2b7a96099dB0863B8313D83086d1E01292
+       - Account5: 0x768C06E270491c03D86f5fC2B9E1ba9E837067eB
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - MILESTONE_MANAGER_ROLE
+(node:20576) UnhandledPromiseRejectionWarning: TypeError: this.removeListener is not a function
+    at Object.receipt (C:\dev\acdi\project\efem-aragon-apps\apps\crowdfunding\node_modules\@nomiclabs\truffle-contract\lib\handlers.js:141:10)
+    at Function.start (C:\dev\acdi\project\efem-aragon-apps\apps\crowdfunding\node_modules\@nomiclabs\truffle-contract\lib\override.js:49:24)
+    at process._tickCallback (internal/process/next_tick.js:68:7)
+(node:20576) UnhandledPromiseRejectionWarning: Unhandled promise rejection. This error originated either by throwing inside of an async function without a catch block, or by rejecting a promise which was not handled with .catch(). (rejection id: 1009)
+(node:20576) [DEP0018] DeprecationWarning: Unhandled promise rejections are deprecated. In the future, promise rejections that are not handled will terminate the Node.js process with a non-zero exit code.
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+   - MILESTONE_REVIEWER_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account4: 0xd97f0f2b7a96099dB0863B8313D83086d1E01292
+       - Account5: 0x768C06E270491c03D86f5fC2B9E1ba9E837067eB
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - RECIPIENT_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account4: 0xd97f0f2b7a96099dB0863B8313D83086d1E01292
+       - Account5: 0x768C06E270491c03D86f5fC2B9E1ba9E837067eB
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+(node:20576) UnhandledPromiseRejectionWarning: TypeError: this.removeListener is not a function
+    at Object.receipt (C:\dev\acdi\project\efem-aragon-apps\apps\crowdfunding\node_modules\@nomiclabs\truffle-contract\lib\handlers.js:141:10)
+    at Function.start (C:\dev\acdi\project\efem-aragon-apps\apps\crowdfunding\node_modules\@nomiclabs\truffle-contract\lib\override.js:49:24)
+    at process._tickCallback (internal/process/next_tick.js:68:7)
+(node:20576) UnhandledPromiseRejectionWarning: Unhandled promise rejection. This error originated either by throwing inside of an async function without a catch block, or by rejecting a promise which was not handled with .catch(). (rejection id: 1442)
+ - Set permissions
+   - CREATE_DAC_ROLE
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - CREATE_CAMPAIGN_ROLE
+       - Account2: 0xdEC19efEEf1962D82FfAA3FC8C9A8064BF5Bbe3c
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+   - CREATE_MILESTONE_ROLE
+       - Account3: 0x8B5Ea78bfa461b81DFFd032D1e5Ed38b9b62651b
+       - Account1: 0x9deC90af27E95299D56Cef85eE1aD7E77353dDBB
+       - Account2: 0xdEC19efEEf1962D82FfAA3FC8C9A8064BF5Bbe3c
+   - EXCHANGE_RATE_ROLE
+   - SET_EXCHANGE_RATE_PROVIDER
+       - Deployer: 0x41ba2e6eF76ABFd57fC0DD03e696c711EC4002Ca
+   - ENABLE_TOKEN_ROLE
+       - Deployer: 0x41ba2e6eF76ABFd57fC0DD03e696c711EC4002Ca
+   - TRANSFER_ROLE
+       - Crowdfunding: 0x0d6e8a5E84dcb19cDF4eC17829Bc2907e7869f21
+ - ETH Exchange Rate
+   - MoCState: 0x0adb40132cB0ffcEf6ED81c26A1881e214100555
+   - ExchangeRateProvider: 0x80Cfd59462B5dFEd38eaC5d8269E09CF341940AB
+ - Enable ETH (RBTC)
+ - Initialized
+```
+
+### Deploy 1 
 
 ```
 All contracts have already been compiled, skipping compilation.
