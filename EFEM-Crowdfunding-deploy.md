@@ -27,5 +27,4 @@ https://feathers.beta.give4forest.org
 Los repositorios de la dapp y feathers cuentan con [actions](https://github.com/features/actions) que automatizan el proceso de generación de nuevas imágenes y el despliegue en algunos casos.  
 En el caso de la *dapp*, los **push sobre la rama master** disparan un action que se encarga de armar el build de producción y dejarlo
 disponible en https://beta.give4forest.org.  
-En el caso de *feathers*, los **push sobre la rama master** disparan un action que crea una nueva imagen de contenedor para *acdi/give4forests-dapp:latest*. Para actualizar la versión que se está ejecutando actualmente es necesario ejecutar 
-`` docker pull acdi/give4forests-dapp:latest`` desde la máquina virtual para traer la última versión disponible desde dockerhub. También puede ser necesario actualizar las versiones dentro de los archivos de docker-compose.  
+En el caso de *feathers*, los **push sobre la rama master** disparan un action que crea una nueva imagen de contenedor para *acdi/give4forests-dapp:latest*. La imagen es subida automáticamente a dockerhub, pero para actualizar la versión en la máquina virtual es necesario ejecutar lo siguiente `` docker pull acdi/give4forests-dapp:latest``. También puede ser necesario actualizar las versiones dentro de los archivos de docker-compose.  
