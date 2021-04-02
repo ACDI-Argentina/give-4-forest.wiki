@@ -2,7 +2,7 @@
 
 En esta sección de describe el despliegue de la aplicación en cada ambiente.
 
-## Testing 
+## Testing (https://beta.give4forest.org)
 El despliegue en el ambiente de Testing se visualiza a continuación:
 
 ![Deploy Testing](images/deploy/deploy-testing.png)
