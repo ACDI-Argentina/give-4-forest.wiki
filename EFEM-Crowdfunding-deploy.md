@@ -5,7 +5,7 @@ En esta sección de describe el despliegue de la aplicación en cada ambiente.
 ## Testing 
 El despliegue en el ambiente de Testing se visualiza a continuación:
 
-![Deploy Testing](images/deploy/deploy-testing).
+![Deploy Testing](images/deploy/deploy-testing.png)
 
 El ambiente de testing se ejecuta sobre una máquina virtual de algún proveedor de internet. Utilizamos docker y docker-compose para la ejecución de contenedores con las distintas partes de la solución, evitando asi posibles conflictos de dependencias.
 El proveedor que estamos utilizando es [Digital Ocean](https://www.digitalocean.com/), pero es relativamente sencillo moverse a otros.  
