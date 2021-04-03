@@ -23,7 +23,7 @@ https://beta.give4forest.org
 https://ipfs.beta.give4forest.org  
 https://feathers.beta.give4forest.org
 
-## Despliegue de nuevas versiones en testing
+### Despliegue de nuevas versiones en testing
 Los repositorios de la dapp y feathers cuentan con [actions](https://github.com/features/actions) que automatizan el proceso de generación de nuevas imágenes y el despliegue en algunos casos.  
 En el caso de la *dapp*, los **push sobre la rama master** disparan un action que se encarga de armar el build de producción y dejarlo
 disponible en https://beta.give4forest.org.  
@@ -41,7 +41,7 @@ https://give4forest.org
 https://ipfs.give4forest.org  
 https://feathers.give4forest.org
 
-## Despliegue de nuevas versiones en producción 
+### Despliegue de nuevas versiones en producción 
 Los repositorios de la dapp y feathers cuentan con actions que facilitan el despliegue de nuevas versiones para el ambiente productivo.  
 
 En el caso de la dapp, existe un action que se ejecuta cuando se agregan nuevos tags de la forma [0-9]+.[0-9]+.[0-9]+. El mismo se encarga de generar el build de React con la configuración del ambiente productivo (esto incluye la dirección del smart contract en RSK Mainnet) y de dejarlo disponible en el servidor de producción en un directorio cuyo nombre es igual al tag utilizado. 
