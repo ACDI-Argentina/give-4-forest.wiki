@@ -23,8 +23,33 @@ https://beta.give4forest.org
 https://ipfs.beta.give4forest.org  
 https://feathers.beta.give4forest.org
 
-## Pasos para el despliegue de nuevas imagenes en testing
+## Despliegue de nuevas versiones en testing
 Los repositorios de la dapp y feathers cuentan con [actions](https://github.com/features/actions) que automatizan el proceso de generación de nuevas imágenes y el despliegue en algunos casos.  
 En el caso de la *dapp*, los **push sobre la rama master** disparan un action que se encarga de armar el build de producción y dejarlo
 disponible en https://beta.give4forest.org.  
 En el caso de *feathers*, los **push sobre la rama master** disparan un action que crea una nueva imagen de contenedor para *acdi/give4forests-dapp:latest*. La imagen es subida automáticamente a dockerhub, pero para actualizar la versión en la máquina virtual es necesario ejecutar lo siguiente `` docker pull acdi/give4forests-dapp:latest``. También puede ser necesario actualizar las versiones dentro de los archivos de docker-compose.  
+
+Para comprobar que versión de la dapp es la que se está utilizando actualmente, se puede consultar el siguiente link: https://beta.give4forest.org/version.html
+
+
+
+## Producción (https://give4forest.org)
+El despliegue en el ambiente productivo es similar al del ambiente de testing, pero se ejecuta en una máquina virtual distinta. Esto permite mejorar el aislamiento entre los distintos entornos.  
+Los subdominios disponibles son los siguientes:
+
+https://give4forest.org           
+https://ipfs.give4forest.org  
+https://feathers.give4forest.org
+
+## Despliegue de nuevas versiones en producción 
+Los repositorios de la dapp y feathers cuentan con actions que facilitan el despliegue de nuevas versiones para el ambiente productivo.  
+
+En el caso de la dapp, existe un action que se ejecuta cuando se agregan nuevos tags de la forma [0-9]+.[0-9]+.[0-9]+. El mismo se encarga de generar el build de React con la configuración del ambiente productivo (esto incluye la dirección del smart contract en RSK Mainnet) y de dejarlo disponible en el servidor de producción en un directorio cuyo nombre es igual al tag utilizado. 
+Luego tenemos un link simbólico (*/home/deployer/dapp*) que usamos para especifiar la versión que queremos que usar.  
+Al no sobreescribir el directorio con la versión previa ,tenemos la posibilidad de realizar un rollback si algo salio mal.
+
+En el caso de feathers, existe un actions que se ejecuta al crear tags de la forma [0-9]+.[0-9]+.[0-9]+
+Este se encarga de generar y subir a dockerhub imagenes con los tags utilizados en el repositorio.
+A modo de ejemplo, una imagen generada por este action será de la forma: *acdi/give4forests-feathers:1.0.0* 
+
+Actualmente los contenedores no se actualizan automáticamente en los servidores. Es necesario conectarse mediante ssh y modificar los docker-compose.yml para que referencien a las versiones deseadas.
