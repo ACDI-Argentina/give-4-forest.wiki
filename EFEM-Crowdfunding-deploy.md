@@ -58,10 +58,32 @@ Los repositorios de la dapp y feathers cuentan con actions que facilitan el desp
 
 En el caso de la dapp, existe un action que se ejecuta cuando se agregan nuevos tags de la forma [0-9]+.[0-9]+.[0-9]+. El mismo se encarga de generar el build de React con la configuración del ambiente productivo (esto incluye la dirección del smart contract en RSK Mainnet) y de dejarlo disponible en el servidor de producción en un directorio cuyo nombre es igual al tag utilizado. 
 Luego tenemos un link simbólico (*/home/deployer/dapp*) que usamos para especifiar la versión que queremos que usar.  
-Al no sobreescribir el directorio con la versión previa ,tenemos la posibilidad de realizar un rollback si algo salio mal.
+Al no sobreescribir el directorio con la versión previa, tenemos la posibilidad de realizar un rollback si algo salio mal.
 
 En el caso de feathers, existe un actions que se ejecuta al crear tags de la forma [0-9]+.[0-9]+.[0-9]+
 Este se encarga de generar y subir a dockerhub imagenes con los tags utilizados en el repositorio.
 A modo de ejemplo, una imagen generada por este action será de la forma: *acdi/give4forests-feathers:1.0.0* 
 
 Actualmente los contenedores no se actualizan automáticamente en los servidores. Es necesario conectarse mediante ssh y modificar los docker-compose.yml para que referencien a las versiones deseadas.
+
+
+
+
+## Pasos para la creación de nuevos entornos
+En esta sección se describen el conjunto de pasos necesarios para dejar todos los servicios funcionado en una máquina virtual desde cero.
+
+### Prerequisitos
+Se debe contar con una VM accesible mediante SSH, que cuente con las siguientes dependencias instaladas:
+* docker
+* docker-compose
+* Nginx
+  
+Es necesario conectarse mediante SSH a la VM, y ejecutar los siguientes pasos:
+1. Clonar [efem-artifacts](https://github.com/ACDI-Argentina/efem-artifacts) en el directorio ``/srv/efem``. Se pueden usar las ramas *staging* o *production* a modo de ejemplo.
+2. Copiar la configuración necesaria para el contenedor de feathers en ``/etc/efem/feathers``. Esto comprende el archivo default.json y un archivo ``.env`` que contiene las credenciales de pinata y la URL de conexión a mongo atlas.
+3. Iniciar los contenedores, para eso posicionarse en ``/srv/efem`` y ejecutar ``docker-compose up -d``. Esto iniciará los contenedores y expondra en los servicios en puertos que luego serán referenciados por nginx.
+4. Copiar el build de la dapp en `/var/www/html/dapp`. Por cuestiones de permisos es recomendable crear un usuario *deployer* y copiar el build en ``/home/deployer/dapp`` y luego crear un link simbolico desde la ubicación antes mencionada
+5. Copiar los archivos que se encuentran dentro del directorio *nginx*, los cuales contienen la configuración de los distintos subdominios a ``/etc/nginx/sites-available``. Editarlos en caso de que sea necesario, y luego crear links simbolicos desde ``/etc/nginx/sites-enabled`` para dejarlos disponibles. Es importante que el sitio raiz contenga una directiva root que referencie al directorio del paso 4. Por ejemplo: ``root /var/www/html/beta/dapp;``. Una vez actualizada la configuración ejecutar ``nginx -s reload`` para que tome los cambios.
+
+Luego de este punto, tendremos todos los servicios ejecutandose, y accesibles desde los subdominios que hayamos creado.
+
