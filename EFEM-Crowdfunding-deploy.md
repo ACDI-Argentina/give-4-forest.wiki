@@ -2,26 +2,39 @@
 
 En esta sección de describe el despliegue de la aplicación en cada ambiente.
 
+## Componentes del sistema
+El siguiente diagrama muestra los distintos componentes que integran la solución, las relaciones
+entre ellos y las relaciones con servicios externos.
+
+![Components](images/deploy/deploy-testing.png)
+
+Estos componentes son ejecutados dentro de los distintos entornos, concretamente contamos con los siguientes:
+* Testing (https://beta.give4forest.org)  
+  Es utilizado para probar nuevas features tan pronto como son desarrolladas.  
+* Producción (https://give4forest.org)  
+  Utilizado por los usuarios de la plataforma y debe ser lo más estable posible.
+
+Los mismos se ejecutan en máquinas virtuales proporcionadas por algún proveedor de infraestructura como servicio (IaaS). Actualmente estamos utilizando [Digital Ocean](https://www.digitalocean.com/), pero es relativamente sencillo moverse a otros. Se utilizan distintas máquinas virtuales para mejorar aislamiento entre los mismos.
+
+Dentro de estas máquinas virtuales utilizamos docker y docker-compose para las distintas partes de la solución, evitando asi posibles conflictos de dependencias y facilitando la migración a otros distintos proveedores. 
+El siguiente diagrama muestra la relación entre los dominios expuestos en cada ambiente, y los contenedores o procesos encargados de implementarlos.  
+![Deploy](images/deploy/give4forest-componentes.png)
+
+A continuación se detallan cuestiones de funcionamiento de los dos ambientes antes mencionados.
+
 ## Testing (https://beta.give4forest.org)
-El despliegue en el ambiente de Testing se visualiza a continuación:
+El ambiente de testing cuenta con los siguientes dominios:
+https://beta.give4forest.org           
+https://ipfs.beta.give4forest.org  
+https://feathers.beta.give4forest.org
 
-![Deploy Testing](images/deploy/deploy-testing.png)
-
-El ambiente de testing se ejecuta sobre una máquina virtual de algún proveedor de internet. Utilizamos docker y docker-compose para la ejecución de contenedores con las distintas partes de la solución, evitando asi posibles conflictos de dependencias.
-El proveedor que estamos utilizando es [Digital Ocean](https://www.digitalocean.com/), pero es relativamente sencillo moverse a otros.  
-En esta VM se levantan los contenedores de Feathers e IPFS. Anteriormente existian contenedores para la dapp y mongodb, pero se reemplazaron de la siguiente manera:
-* La dapp se construye de la forma especificada en [React Production Build](https://reactjs.org/docs/optimizing-performance.html#use-the-production-build). Se genera de esta forma un directorio de recursos estáticos que podemos servir con cualquier servidor web, en nuestro caso utilizamos Nginx.
-* La instancia local de mongodb, fue reemplazada mediante el uso de servicio [Mongo Atlas](https://www.mongodb.com/cloud/atlas), esto nos permite liberar recursos dentro de las VMs, mientras que mejora la disponibilidad.
+Los servicios de feathers e IPFS son implementados mediante contenedores. Anteriormente existian contenedores para la dapp y mongodb, pero se reemplazaron de la siguiente manera:
+* La **dapp** se construye de la forma especificada en [React Production Build](https://reactjs.org/docs/optimizing-performance.html#use-the-production-build). Se genera de esta forma un directorio de recursos estáticos que podemos servir con cualquier servidor web, en nuestro caso utilizamos Nginx.
+* La instancia local de **mongodb**, fue reemplazada mediante el uso de servicio [Mongo Atlas](https://www.mongodb.com/cloud/atlas), esto nos permite liberar recursos dentro de las VMs, mientras que mejora la disponibilidad.
 
 El nodo *IPFS* se utiliza como Gateway de la *Dapp* en el browser. Para asegurar la persistencia de los recursos almacenados en IPFS se utiliza el servicio de Pinning de *Pinata*.
 
 No se cuenta con un nodo propio de la Blockchain de *RSK*, sino que se utiliza el nodo público de la red *Testnet* accesible desde https://public-node.testnet.rsk.co.
-
-Además de los contenedores mencionados anteriormente, utilizamos Nginx para exponer los servicios de los contenedores en distintos subdominios. En el caso del ambiente de testing, los dominios son los siguientes:
-
-https://beta.give4forest.org           
-https://ipfs.beta.give4forest.org  
-https://feathers.beta.give4forest.org
 
 ### Despliegue de nuevas versiones en testing
 Los repositorios de la dapp y feathers cuentan con [actions](https://github.com/features/actions) que automatizan el proceso de generación de nuevas imágenes y el despliegue en algunos casos.  
@@ -34,8 +47,7 @@ Para comprobar que versión de la dapp es la que se está utilizando actualmente
 
 
 ## Producción (https://give4forest.org)
-El despliegue en el ambiente productivo es similar al del ambiente de testing, pero se ejecuta en una máquina virtual distinta. Esto permite mejorar el aislamiento entre los distintos entornos.  
-Los subdominios disponibles son los siguientes:
+En el caso de producción, los subdominios disponibles son los siguientes:
 
 https://give4forest.org           
 https://ipfs.give4forest.org  
