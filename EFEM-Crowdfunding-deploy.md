@@ -2,66 +2,88 @@
 
 En esta sección de describe el despliegue de la aplicación en cada ambiente.
 
-## Testing
+## Componentes del sistema
+El siguiente diagrama muestra los distintos componentes que integran la solución, las relaciones
+entre ellos y las relaciones con servicios externos.
 
-El despliegue en el ambiente de Testing se visualiza a continuación:
+![Components](images/deploy/deploy-testing.png)
 
-![Deploy Testing](images/deploy/deploy-testing.png)
+Estos componentes son ejecutados dentro de los distintos entornos, concretamente contamos con los siguientes:
+* Testing (https://beta.give4forest.org)  
+  Es utilizado para probar nuevas features tan pronto como son desarrolladas.  
+* Producción (https://give4forest.org)  
+  Utilizado por los usuarios de la plataforma y debe ser lo más estable posible.
 
-Sobre *[Google Cloud Platform](https://cloud.google.com/)* se cuenta con una máquina virtual utilizando el producto *Compute Engine*. Dicha VM tiene instalado *Docker* y *Docker Compose* para la ejecución de los contenedores.
+Los mismos se ejecutan en máquinas virtuales proporcionadas por algún proveedor de infraestructura como servicio (IaaS). Actualmente estamos utilizando [Digital Ocean](https://www.digitalocean.com/), pero es relativamente sencillo moverse a otros. Se utilizan distintas máquinas virtuales para mejorar aislamiento entre los mismos.
 
-En la VM se levantan los contenedores de *Dapp*, *Feathers*, *MongoDB* e *IPFS*.
+Dentro de estas máquinas virtuales utilizamos docker y docker-compose para las distintas partes de la solución, evitando asi posibles conflictos de dependencias y facilitando la migración a otros distintos proveedores. 
+El siguiente diagrama muestra la relación entre los dominios expuestos en cada ambiente, y los contenedores o procesos encargados de implementarlos.  
+![Deploy](images/deploy/give4forest-componentes.png)
+
+A continuación se detallan cuestiones de funcionamiento de los dos ambientes antes mencionados.
+
+## Testing (https://beta.give4forest.org)
+El ambiente de testing cuenta con los siguientes dominios:
+https://beta.give4forest.org           
+https://ipfs.beta.give4forest.org  
+https://feathers.beta.give4forest.org
+
+Los servicios de feathers e IPFS son implementados mediante contenedores. Anteriormente existian contenedores para la dapp y mongodb, pero se reemplazaron de la siguiente manera:
+* La **dapp** se construye de la forma especificada en [React Production Build](https://reactjs.org/docs/optimizing-performance.html#use-the-production-build). Se genera de esta forma un directorio de recursos estáticos que podemos servir con cualquier servidor web, en nuestro caso utilizamos Nginx.
+* La instancia local de **mongodb**, fue reemplazada mediante el uso de servicio [Mongo Atlas](https://www.mongodb.com/cloud/atlas), esto nos permite liberar recursos dentro de las VMs, mientras que mejora la disponibilidad.
 
 El nodo *IPFS* se utiliza como Gateway de la *Dapp* en el browser. Para asegurar la persistencia de los recursos almacenados en IPFS se utiliza el servicio de Pinning de *Pinata*.
 
 No se cuenta con un nodo propio de la Blockchain de *RSK*, sino que se utiliza el nodo público de la red *Testnet* accesible desde https://public-node.testnet.rsk.co.
 
+### Despliegue de nuevas versiones en testing
+Los repositorios de la dapp y feathers cuentan con [actions](https://github.com/features/actions) que automatizan el proceso de generación de nuevas imágenes y el despliegue en algunos casos.  
+En el caso de la *dapp*, los **push sobre la rama master** disparan un action que se encarga de armar el build de producción y dejarlo
+disponible en https://beta.give4forest.org.  
+En el caso de *feathers*, los **push sobre la rama master** disparan un action que crea una nueva imagen de contenedor para *acdi/give4forests-feathers:latest*. La imagen es subida automáticamente a dockerhub, pero para actualizar la versión en la máquina virtual es necesario ejecutar lo siguiente `` docker pull acdi/give4forests-feathers:latest``. También puede ser necesario actualizar las versiones dentro de los archivos de docker-compose.  
 
-## Pasos para el despliegue de nuevas imagenes en testing
-
-Es importante que el código de la versión a construir se encuentre en *\${EFEM_ARTIFACTS_PATH}/dapp/app* y *\${EFEM_ARTIFACTS_PATH}/feathers/app* respectivamente. Esto es asi porque en las instrucciones de build, se utilizan como directorios dapp y feathers de forma relativa. 
-
-La instruccion [build](https://docs.docker.com/compose/compose-file/#build) del compose file, le indica a docker cual es el directorio que debe utilizar para construir una imagen. Se espera que en ese directorio se encuentre el archivo Dockerfile junto con el resto de recursos necesarios.
-
-### Construcción de images y subida a [DockerHub](https://hub.docker.com/)
-```
-IMG_TAG=v1.0.0-alpha.3
-
-cd ${EFEM_ARTIFACTS_PATH}
-SERVICE_NAME=efem-dapp 
-IMAGE_NAME=acdi/give4forests-dapp
-
-docker-compose -f docker-compose.yml -f docker-compose.development.yml build ${SERVICE_NAME}
-
-docker tag ${IMAGE_NAME}:latest ${IMAGE_NAME}:${IMG_TAG}
-
-docker push ${IMAGE_NAME}:${IMG_TAG}
-docker push ${IMAGE_NAME}:latest
-```
-
-
-### Actualización de la imagen en el entorno destino (staging)
-Nos conectamos por ssh a la VM destino, y hacemos lo siguiente
-
-Obtenemos la nueva imagen:
-```
-docker pull acdi/give4forests-dapp:latest
-```
-Podemos verificar que las imagenes se hayan descargado correctamente ejecutando
-```
-docker image ls
-```
-
-Actualizamos las variables de entorno desde el archivo **docker-compose.staging.yml**, esto suele ser necesario para actualizar el address del smart contract de crowdfunding
-
-Detenemos y borramos el contenedor a actualizar
-```
-SERVICE_NAME=efem-dapp
-docker stop ${SERVICE_NAME} && docker rm ${SERVICE_NAME}
-cd ${EFEM_ARTIFACTS_PATH}
-docker-compose -f docker-compose.yml -f docker-compose.staging.yml up -d ${SERVICE_NAME}
-```
+Para comprobar que versión de la dapp es la que se está utilizando actualmente, se puede consultar el siguiente link: https://beta.give4forest.org/version.html
 
 
 
-Dapp: http://34.122.49.162
+## Producción (https://give4forest.org)
+En el caso de producción, los subdominios disponibles son los siguientes:
+
+https://give4forest.org           
+https://ipfs.give4forest.org  
+https://feathers.give4forest.org
+
+### Despliegue de nuevas versiones en producción 
+Los repositorios de la dapp y feathers cuentan con actions que facilitan el despliegue de nuevas versiones para el ambiente productivo.  
+
+En el caso de la dapp, existe un action que se ejecuta cuando se agregan nuevos tags de la forma [0-9]+.[0-9]+.[0-9]+. El mismo se encarga de generar el build de React con la configuración del ambiente productivo (esto incluye la dirección del smart contract en RSK Mainnet) y de dejarlo disponible en el servidor de producción en un directorio cuyo nombre es igual al tag utilizado. 
+Luego tenemos un link simbólico (*/home/deployer/dapp*) que usamos para especifiar la versión que queremos que usar.  
+Al no sobreescribir el directorio con la versión previa, tenemos la posibilidad de realizar un rollback si algo salio mal.
+
+En el caso de feathers, existe un actions que se ejecuta al crear tags de la forma [0-9]+.[0-9]+.[0-9]+
+Este se encarga de generar y subir a dockerhub imagenes con los tags utilizados en el repositorio.
+A modo de ejemplo, una imagen generada por este action será de la forma: *acdi/give4forests-feathers:1.0.0* 
+
+Actualmente los contenedores no se actualizan automáticamente en los servidores. Es necesario conectarse mediante ssh y modificar los docker-compose.yml para que referencien a las versiones deseadas.
+
+
+
+
+## Pasos para la creación de nuevos entornos
+En esta sección se describen el conjunto de pasos necesarios para dejar todos los servicios funcionado en una máquina virtual desde cero.
+
+### Prerequisitos
+Se debe contar con una VM accesible mediante SSH, que cuente con las siguientes dependencias instaladas:
+* docker
+* docker-compose
+* Nginx
+  
+Es necesario conectarse mediante SSH a la VM, y ejecutar los siguientes pasos:
+1. Clonar [efem-artifacts](https://github.com/ACDI-Argentina/efem-artifacts) en el directorio ``/srv/efem``. Se pueden usar las ramas *staging* o *production* a modo de ejemplo.
+2. Copiar la configuración necesaria para el contenedor de feathers en ``/etc/efem/feathers``. Esto comprende el archivo default.json y un archivo ``.env`` que contiene las credenciales de pinata y la URL de conexión a mongo atlas.
+3. Iniciar los contenedores, para eso posicionarse en ``/srv/efem`` y ejecutar ``docker-compose up -d``. Esto iniciará los contenedores y expondra en los servicios en puertos que luego serán referenciados por nginx.
+4. Copiar el build de la dapp en `/var/www/html/dapp`. Por cuestiones de permisos es recomendable crear un usuario *deployer* y copiar el build en ``/home/deployer/dapp`` y luego crear un link simbolico desde la ubicación antes mencionada
+5. Copiar los archivos que se encuentran dentro del directorio *nginx*, los cuales contienen la configuración de los distintos subdominios a ``/etc/nginx/sites-available``. Editarlos en caso de que sea necesario, y luego crear links simbolicos desde ``/etc/nginx/sites-enabled`` para dejarlos disponibles. Es importante que el sitio raiz contenga una directiva root que referencie al directorio del paso 4. Por ejemplo: ``root /var/www/html/beta/dapp;``. Una vez actualizada la configuración ejecutar ``nginx -s reload`` para que tome los cambios.
+
+Luego de este punto, tendremos todos los servicios ejecutandose, y accesibles desde los subdominios que hayamos creado.
+
