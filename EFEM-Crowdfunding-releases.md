@@ -2,6 +2,32 @@
 
 En esta sección de se listan las especificaciones de las versiones liberada. Las versiones son nonmbradas siguiendo la nomenclatura de [Semantic Versioning](https://semver.org/)
 
+## v1.1.0
+
+Upgrade:
+
+```
+PS C:\dev\acdi\project\efem-aragon-apps\apps\crowdfunding> $env:BUIDLER_NETWORK="rskMainnet"
+PS C:\dev\acdi\project\efem-aragon-apps\apps\crowdfunding> $env:CROWDFUNDING_ADDRESS="0xfC8bc94Bb3aBc39bed5f5a572CeDe72Df0D498a4"
+PS C:\dev\acdi\project\efem-aragon-apps\apps\crowdfunding> node .\scripts\upgrade-v1.1.0.js
+Upgrade v1.1.0
+ - BUIDLER_NETWORK: rskMainnet
+ - CROWDFUNDING_ADDRESS: 0xfC8bc94Bb3aBc39bed5f5a572CeDe72Df0D498a4
+Crowdfunding compile
+All contracts have already been compiled, skipping compilation.
+ - ERC20 Tokens
+   - RifToken: 0x2acc95758f8b5f583470ba265eb685a8f45fc9d5
+   - DocToken: 0xe700691dA7b9851F2F35f8b8182c69c53CcaD9Db
+ - RBTC Exchange Rate
+   - MoCState: 0xb9C42EFc8ec54490a37cA91c423F7285Fa01e257
+   - RoCState: 0x541F68a796Fe5ae3A381d2Aa5a50b975632e40A6
+   - ExchangeRateProvider: 0xdC5adcbe3380Db44Bf5A4E5100a90930e112AC47
+   - Set ExchangeRateProvider en Crowdfunding
+ - Enable token donations
+   - RifToken: 0x2acc95758f8b5f583470ba265eb685a8f45fc9d5
+   - DocToken: 0xe700691dA7b9851F2F35f8b8182c69c53CcaD9Db
+```
+
 ## v1.0.0
 
 - @acdi/give4forests-dapp: [v1.0.0](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.0.0)
@@ -85,6 +111,28 @@ Crowdfunding deploy
    - ExchangeRateProvider: 0xc989180987c1Fa22cB023Ee084C55B150247aC9E
  - Enable ETH (RBTC)
  - Initialized
+```
+
+## v1.1.0-beta.1
+
+```
+_> node .\scripts\upgrade-v1.1.0.js
+Upgrade v1.1.0
+ - BUIDLER_NETWORK: rskTestnet
+ - CROWDFUNDING_ADDRESS: 0xf4876AC9F3B8e1a5fe77C1CDFa230e5ba414464c
+Crowdfunding compile
+All contracts have already been compiled, skipping compilation.
+ - ERC20 Tokens
+   - RifToken: 0x19f64674d8a5b4e652319f5e239efd3bc969a1fe
+   - DocToken: 0xCB46c0ddc60D18eFEB0E586C17Af6ea36452Dae0
+ - RBTC Exchange Rate
+   - MoCState: 0x0adb40132cB0ffcEf6ED81c26A1881e214100555
+   - RoCState: 0x496eD67F77D044C8d9471fe86085Ccb5DC4d2f63
+   - ExchangeRateProvider: 0xa7A3fb7702FaDE27c98FB6D6ABEEe5C0cdE882bF
+   - Set ExchangeRateProvider en Crowdfunding
+ - Enable token donations
+   - RifToken: 0x19f64674d8a5b4e652319f5e239efd3bc969a1fe
+   - DocToken: 0xCB46c0ddc60D18eFEB0E586C17Af6ea36452Dae0
 ```
 
 ## v1.0.0-beta.3
