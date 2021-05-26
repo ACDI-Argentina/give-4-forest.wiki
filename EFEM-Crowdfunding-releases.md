@@ -4,9 +4,9 @@ En esta sección de se listan las especificaciones de las versiones liberada. La
 
 ## v1.1.0
 
-- @acdi/give4forests-dapp: [v1.1.0](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/v1.1.0)
-- @acdi/give4forests-feathers: [v1.1.0](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/v1.1.0)
-- @acdi/give4forests-crowdfunding-contract: [v1.1.0](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/v1.1.0)
+- @acdi/give4forests-dapp: [1.1.0](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.1.0)
+- @acdi/give4forests-feathers: [1.1.0](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.1.0)
+- @acdi/give4forests-crowdfunding-contract: [1.1.0](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.1.0)
 
 Upgrade de contratos:
 
