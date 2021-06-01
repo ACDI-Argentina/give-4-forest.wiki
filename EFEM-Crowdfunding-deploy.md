@@ -38,7 +38,7 @@ No se cuenta con un nodo propio de la Blockchain de *RSK*, sino que se utiliza e
 
 ### Despliegue de nuevas versiones en testing
 Los repositorios de la dapp y feathers cuentan con [actions](https://github.com/features/actions) que automatizan el proceso de generación de nuevas imágenes y el despliegue en algunos casos.  
-En el caso de la *dapp*, los **push sobre la rama master** disparan un action que se encarga de armar el build de producción y dejarlo
+En el caso de la *dapp*, los **push sobre la rama master** disparan un action que se encarga de armar el build de testing y dejarlo
 disponible en https://beta.give4forest.org.  
 En el caso de *feathers*, los **push sobre la rama master** disparan un action que crea una nueva imagen de contenedor para *acdi/give4forests-feathers:latest*. La imagen es subida automáticamente a dockerhub, pero para actualizar la versión en la máquina virtual es necesario ejecutar lo siguiente `` docker pull acdi/give4forests-feathers:latest``. También puede ser necesario actualizar las versiones dentro de los archivos de docker-compose.  
 
@@ -79,9 +79,9 @@ Se debe contar con una VM accesible mediante SSH, que cuente con las siguientes 
 * Nginx
   
 Es necesario conectarse mediante SSH a la VM, y ejecutar los siguientes pasos:
-1. Clonar [efem-artifacts](https://github.com/ACDI-Argentina/efem-artifacts) en el directorio ``/srv/efem``. Se pueden usar las ramas *staging* o *production* a modo de ejemplo.
+1. Clonar [efem-artifacts](https://github.com/ACDI-Argentina/efem-artifacts) en el directorio ``/srv/efem``.
 2. Copiar la configuración necesaria para el contenedor de feathers en ``/etc/efem/feathers``. Esto comprende el archivo default.json y un archivo ``.env`` que contiene las credenciales de pinata y la URL de conexión a mongo atlas.
-3. Iniciar los contenedores, para eso posicionarse en ``/srv/efem`` y ejecutar ``docker-compose up -d``. Esto iniciará los contenedores y expondra en los servicios en puertos que luego serán referenciados por nginx.
+3. Iniciar los contenedores, para eso posicionarse en ``/srv/efem`` y ejecutar ``docker-compose up -f {filename} -d``. Esto iniciará los contenedores y expondra en los servicios en puertos que luego serán referenciados por nginx.
 4. Copiar el build de la dapp en `/var/www/html/dapp`. Por cuestiones de permisos es recomendable crear un usuario *deployer* y copiar el build en ``/home/deployer/dapp`` y luego crear un link simbolico desde la ubicación antes mencionada
 5. Copiar los archivos que se encuentran dentro del directorio *nginx*, los cuales contienen la configuración de los distintos subdominios a ``/etc/nginx/sites-available``. Editarlos en caso de que sea necesario, y luego crear links simbolicos desde ``/etc/nginx/sites-enabled`` para dejarlos disponibles. Es importante que el sitio raiz contenga una directiva root que referencie al directorio del paso 4. Por ejemplo: ``root /var/www/html/beta/dapp;``. Una vez actualizada la configuración ejecutar ``nginx -s reload`` para que tome los cambios.
 
