@@ -117,6 +117,31 @@ Crowdfunding deploy
  - Initialized
 ```
 
+## v1.2.0-beta.1
+
+```
+_> node .\scripts\upgrade-v1.2.0.js
+Upgrade v1.2.0
+ - BUIDLER_NETWORK: rskTestnet
+Crowdfunding compile
+All contracts have already been compiled, skipping compilation.
+Crowdfunding deploy
+ - Libraries
+   - Entity Lib: 0x5A8161bc9724828a5e01BB5620e48Cc342C39616     
+   - Dac Lib: 0xA87903C1537482c43b3E76Dc06a6B3A61B170F1e        
+   - Campaign Lib: 0xF52909b1c703142eaDf568A2b262982eb16882d4   
+   - Milestone Lib: 0xC8Fb1e0e04AB94d6C46c72e60538f42d6525C9aF  
+   - Activity Lib: 0x152c8F248254D76947D1585A3Aaa4A4b0515076D   
+   - Donation Lib: 0x57B654e72c9ED35dE3DEda574f5C1A682a55C36e   
+   - Array Lib: 0xBF39fbFc22C0A00963dB3ED1729732165567FFc1      
+ - Crowdfunding Base: 0x9d8471f8a6ACA7Ba335413fA2D76C5083A4b911a
+ - Upgrade app
+   - DAO Address: 0x4dBD7eCfd0f6b792b4336e46C696C9164f4f75b7
+   - Namespace: 0xf1f3eb40f5bc1ad1344716ced8b8a0431d840b5783aea1fd01786bc26f35ac0f
+   - App Id: 0x8e3a5a90ba59317972391d471e3bd5c0381e447d021dd00abc484650b2a4079f
+   - App Address: 0x9d8471f8a6ACA7Ba335413fA2D76C5083A4b911a
+```
+
 ## v1.1.0-beta.1
 
 ```
