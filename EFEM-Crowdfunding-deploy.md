@@ -79,7 +79,7 @@ Se debe contar con una VM accesible mediante SSH, que cuente con las siguientes 
 * Nginx
   
 Es necesario conectarse mediante SSH a la VM, y ejecutar los siguientes pasos:
-1. Clonar [efem-artifacts](https://github.com/ACDI-Argentina/efem-artifacts) en el directorio ``/srv/efem``.
+1. Clonar [efem-docker](https://github.com/ACDI-Argentina/efem-docker) en el directorio ``/srv/efem``.
 2. Copiar la configuración necesaria para el contenedor de feathers en ``/etc/efem/feathers``. Esto comprende el archivo default.json y un archivo ``.env`` que contiene las credenciales de pinata y la URL de conexión a mongo atlas.
 3. Iniciar los contenedores, para eso posicionarse en ``/srv/efem`` y ejecutar ``docker-compose up -f {filename} -d``. Esto iniciará los contenedores y expondra en los servicios en puertos que luego serán referenciados por nginx.
 4. Copiar el build de la dapp en `/var/www/html/dapp`. Por cuestiones de permisos es recomendable crear un usuario *deployer* y copiar el build en ``/home/deployer/dapp`` y luego crear un link simbolico desde la ubicación antes mencionada
