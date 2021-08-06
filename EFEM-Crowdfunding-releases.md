@@ -2,6 +2,38 @@
 
 En esta sección de se listan las especificaciones de las versiones liberada. Las versiones son nonmbradas siguiendo la nomenclatura de [Semantic Versioning](https://semver.org/)
 
+## v1.2.0
+
+- @acdi/give4forests-dapp: [1.2.0](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.2.0)
+- @acdi/give4forests-crowdfunding-contract: [1.2.0](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.2.0)
+
+Upgrade de contratos:
+
+```
+PS C:\dev\acdi\project\efem-aragon-apps\apps\crowdfunding> $env:BUIDLER_NETWORK="rskMainnet"
+PS C:\dev\acdi\project\efem-aragon-apps\apps\crowdfunding> $env:CROWDFUNDING_ADDRESS="0xd598F0116dd8c36b4E2aEcF7ac54553E93bD340A"
+PS C:\dev\acdi\project\efem-aragon-apps\apps\crowdfunding> node .\scripts\upgrade-v1.2.0.js
+Upgrade v1.2.0
+ - BUIDLER_NETWORK: rskMainnet
+Crowdfunding compile
+All contracts have already been compiled, skipping compilation.
+Crowdfunding deploy
+ - Libraries
+   - Entity Lib: 0x7E07dCd98CA3140ae884C711Cec34D3B0545BF51     
+   - Dac Lib: 0x3CC26cf808A46d6aCCf11A6d6928193ff6403167        
+   - Campaign Lib: 0x2ea6dbb4E6DbC0F87a8CD0B8dC22894fBC96af2A   
+   - Milestone Lib: 0xCc7ECF4058255B338640dA6F319EEd0b5d70a0EC  
+   - Activity Lib: 0x2Dec5258D6177de8A886AF3DF3ef9f9e12B80222   
+   - Donation Lib: 0x7aA170dB95101C902C629aAf77Bd711950508Ec9   
+   - Array Lib: 0x71cD4E418d84494dd3430dcB52e0a6156E2C9600      
+ - Crowdfunding Base: 0x7587DC1b8673E3689cc4aFdAB9727AeFf099b8b9
+ - Upgrade app
+   - DAO Address: 0xd598F0116dd8c36b4E2aEcF7ac54553E93bD340A
+   - Namespace: 0xf1f3eb40f5bc1ad1344716ced8b8a0431d840b5783aea1fd01786bc26f35ac0f
+   - App Id: 0x8e3a5a90ba59317972391d471e3bd5c0381e447d021dd00abc484650b2a4079f   
+   - App Address: 0x7587DC1b8673E3689cc4aFdAB9727AeFf099b8b9
+```
+
 ## v1.1.0
 
 - @acdi/give4forests-dapp: [1.1.0](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.1.0)
