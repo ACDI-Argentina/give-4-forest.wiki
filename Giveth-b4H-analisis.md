@@ -141,4 +141,4 @@ A continuación me mencionan algunas de las ventajas y desventajas de cada soluc
 
 Como uno de los principales RNF de El Futuro está en el Monte es que la plataforma de crowdfunding funcione sobre RSK, se opta por el fork de *Blockchain 4 Humanity* como base de la plataforma, a pesar de contar actualmente con una comunidad más reducida que la original de Giveth. Además, dicha solución no requiere contar con una blockchain de testing.
 
-Para avazar sobre b4H se requiere diseñar una solución que complete el circuito para realizar donaciones y además mejor sus falencias, sobre todo en el diseño del smart contract LiquidPledging.
+Para avanzar sobre b4H se requiere diseñar una solución que complete el circuito para realizar donaciones y además mejorar sus falencias, sobre todo en el diseño del smart contract LiquidPledging.
