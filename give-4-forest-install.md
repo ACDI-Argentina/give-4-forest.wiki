@@ -1,4 +1,4 @@
-# Instalación de EFEM Crowdfunding
+# Instalación de Give 4 Forest
 
 Aquí se trata la construcción y despliegue de la plataforma.
 
@@ -47,7 +47,7 @@ El setup del módulo implica la instalación de sus dependencias, inicializació
 Para todos los scripts ejecutados en este apartado, se requiere establecer el directorio *HOME* donde se encuentran los fuentes del módulo *EFEM Dapp Feathers*. Crear un archivo (si aún no existe) denominado *.setenv* con la siguiente configuración:
 
 ```
-    EFEM_DAPP_FEATHERS_SOURCE_HOME="/home/user/dev/project/acdi/efem/efem-crowdfunding-feathers"
+    EFEM_DAPP_FEATHERS_SOURCE_HOME="/home/user/dev/project/acdi/efem/give-4-forest-feathers"
 ```
 
 #### 3.1. Build
@@ -99,7 +99,7 @@ El setup del módulo implica la instalación de sus dependencias e inicializaci�
 Para todos los scripts ejecutados en este apartado, se requiere establecer el directorio *HOME* donde se encuentran los fuentes del módulo *EFEM Dapp UI*. Crear un archivo (si aún no existe) denominado *.setenv* con la siguiente configuración:
 
 ```
-    EFEM_DAPP_UI_SOURCE_HOME="/home/user/dev/project/acdi/efem/efem-crowdfunding-dapp"
+    EFEM_DAPP_UI_SOURCE_HOME="/home/user/dev/project/acdi/efem/give-4-forest-dapp"
 ```
 
 #### 4.1. Build
@@ -140,6 +140,6 @@ Terminal 4
 
 ### Uso de la aplicación
 
-Las instrucciones de uso de la aplicación se encuentran [aquí](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/wiki/Giveth-b4H-instrucciones-uso).
+Las instrucciones de uso de la aplicación se encuentran [aquí](https://github.com/ACDI-Argentina/give-4-forest-dapp/wiki/Giveth-b4H-instrucciones-uso).
 
 Por le momento, las instrucciones hacen referencia al proyecto b4H porque desde allí parte el desarrollo.

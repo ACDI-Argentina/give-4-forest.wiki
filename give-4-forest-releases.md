@@ -4,8 +4,8 @@ En esta sección de se listan las especificaciones de las versiones liberada. La
 
 ## v1.2.0
 
-- @acdi/give4forests-dapp: [1.2.0](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.2.0)
-- @acdi/give4forests-feathers: [1.2.0](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.2.0)
+- @acdi/give4forests-dapp: [1.2.0](https://github.com/ACDI-Argentina/give-4-forest-dapp/releases/tag/1.2.0)
+- @acdi/give4forests-feathers: [1.2.0](https://github.com/ACDI-Argentina/give-4-forest-feathers/releases/tag/1.2.0)
 - @acdi/give4forests-crowdfunding-contract: [1.2.0](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.2.0)
 
 Upgrade de contratos:
@@ -37,8 +37,8 @@ Crowdfunding deploy
 
 ## v1.1.0
 
-- @acdi/give4forests-dapp: [1.1.0](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.1.0)
-- @acdi/give4forests-feathers: [1.1.0](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.1.0)
+- @acdi/give4forests-dapp: [1.1.0](https://github.com/ACDI-Argentina/give-4-forest-dapp/releases/tag/1.1.0)
+- @acdi/give4forests-feathers: [1.1.0](https://github.com/ACDI-Argentina/give-4-forest-feathers/releases/tag/1.1.0)
 - @acdi/give4forests-crowdfunding-contract: [1.1.0](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.1.0)
 
 Upgrade de contratos:
@@ -67,8 +67,8 @@ All contracts have already been compiled, skipping compilation.
 
 ## v1.0.0
 
-- @acdi/give4forests-dapp: [v1.0.0](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.0.0)
-- @acdi/give4forests-feathers: [v1.0.0](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.0.0)
+- @acdi/give4forests-dapp: [v1.0.0](https://github.com/ACDI-Argentina/give-4-forest-dapp/releases/tag/1.0.0)
+- @acdi/give4forests-feathers: [v1.0.0](https://github.com/ACDI-Argentina/give-4-forest-feathers/releases/tag/1.0.0)
 - @acdi/give4forests-crowdfunding-contract: [v1.0.0](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.0.0)
 
 ```
@@ -201,8 +201,8 @@ All contracts have already been compiled, skipping compilation.
 
 URL: https://beta.give4forest.org
 
-- @acdi/give4forests-dapp: [v1.0.0-beta.3](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.0.0-beta.3)
-- @acdi/give4forests-feathers: [v1.0.0-beta.3](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.0.0-beta.3)
+- @acdi/give4forests-dapp: [v1.0.0-beta.3](https://github.com/ACDI-Argentina/give-4-forest-dapp/releases/tag/1.0.0-beta.3)
+- @acdi/give4forests-feathers: [v1.0.0-beta.3](https://github.com/ACDI-Argentina/give-4-forest-feathers/releases/tag/1.0.0-beta.3)
 - @acdi/give4forests-crowdfunding-contract: [v1.0.0-beta.3](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.0.0-beta.3)
 
 ### Deploy 3
@@ -431,8 +431,8 @@ Crowdfunding deploy
 
 URL: https://beta.give4forest.org
 
-- @acdi/give4forests-dapp: [v1.0.0-beta.2](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.0.0-beta.2)
-- @acdi/give4forests-feathers: [v1.0.0-beta.2](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.0.0-beta.2)
+- @acdi/give4forests-dapp: [v1.0.0-beta.2](https://github.com/ACDI-Argentina/give-4-forest-dapp/releases/tag/1.0.0-beta.2)
+- @acdi/give4forests-feathers: [v1.0.0-beta.2](https://github.com/ACDI-Argentina/give-4-forest-feathers/releases/tag/1.0.0-beta.2)
 - @acdi/give4forests-crowdfunding-contract: [v1.0.0-beta.2](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.0.0-beta.2)
 
 ```
@@ -505,8 +505,8 @@ Crowdfunding deploy
 
 URL: https://beta.give4forest.org
 
-- @acdi/give4forests-dapp: [v1.0.0-beta.1](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.0.0-beta.1)
-- @acdi/give4forests-feathers: [v1.0.0-beta.1](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.0.0-beta.1)
+- @acdi/give4forests-dapp: [v1.0.0-beta.1](https://github.com/ACDI-Argentina/give-4-forest-dapp/releases/tag/1.0.0-beta.1)
+- @acdi/give4forests-feathers: [v1.0.0-beta.1](https://github.com/ACDI-Argentina/give-4-forest-feathers/releases/tag/1.0.0-beta.1)
 - @acdi/give4forests-crowdfunding-contract: [v1.0.0-beta.1](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.0.0-beta.1)
 
 ```
@@ -576,8 +576,8 @@ Crowdfunding deploy
 
 ## v1.0.0-alpha.4
 
-- @acdi/give4forests-dapp: [v1.0.0-alpha.4](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.0.0-alpha.4)
-- @acdi/give4forests-feathers: [v1.0.0-alpha.4](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.0.0-alpha.4)
+- @acdi/give4forests-dapp: [v1.0.0-alpha.4](https://github.com/ACDI-Argentina/give-4-forest-dapp/releases/tag/1.0.0-alpha.4)
+- @acdi/give4forests-feathers: [v1.0.0-alpha.4](https://github.com/ACDI-Argentina/give-4-forest-feathers/releases/tag/1.0.0-alpha.4)
 - @acdi/give4forests-crowdfunding-contract: [v1.0.0-alpha.5](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.0.0-alpha.5)
 
 ```
@@ -647,8 +647,8 @@ Crowdfunding deploy
 
 ## v1.0.0-alpha.3
 
-- @acdi/give4forests-dapp: [v1.0.0-alpha.3](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.0.0-alpha.3)
-- @acdi/give4forests-feathers: [v1.0.0-alpha.3](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.0.0-alpha.3)
+- @acdi/give4forests-dapp: [v1.0.0-alpha.3](https://github.com/ACDI-Argentina/give-4-forest-dapp/releases/tag/1.0.0-alpha.3)
+- @acdi/give4forests-feathers: [v1.0.0-alpha.3](https://github.com/ACDI-Argentina/give-4-forest-feathers/releases/tag/1.0.0-alpha.3)
 - @acdi/give4forests-crowdfunding-contract: [v1.0.0-alpha.4](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.0.0-alpha.4)
 
 ```
@@ -714,8 +714,8 @@ Crowdfunding deploy
 
 ## v1.0.0-alpha.2
 
-- @acdi/give4forests-dapp: [v1.0.0-alpha.2](https://github.com/ACDI-Argentina/efem-crowdfunding-dapp/releases/tag/1.0.0-alpha.2)
-- @acdi/give4forests-feathers: [v1.0.0-alpha.2](https://github.com/ACDI-Argentina/efem-crowdfunding-feathers/releases/tag/1.0.0-alpha.2)
+- @acdi/give4forests-dapp: [v1.0.0-alpha.2](https://github.com/ACDI-Argentina/give-4-forest-dapp/releases/tag/1.0.0-alpha.2)
+- @acdi/give4forests-feathers: [v1.0.0-alpha.2](https://github.com/ACDI-Argentina/give-4-forest-feathers/releases/tag/1.0.0-alpha.2)
 - @acdi/give4forests-crowdfunding-contract: [v1.0.0-alpha.3](https://github.com/ACDI-Argentina/efem-aragon-apps/releases/tag/1.0.0-alpha.3)
 
 ```
