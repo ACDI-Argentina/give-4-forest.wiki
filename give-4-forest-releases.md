@@ -2,6 +2,249 @@
 
 En esta sección de se listan las especificaciones de las versiones liberada. Las versiones son nonmbradas siguiendo la nomenclatura de [Semantic Versioning](https://semver.org/)
 
+## v2.0.0
+
+### Smart contracts Testnet
+
+```
+
+PS C:\dev\acdi\project\give-4-forest-contract> $env:DAO_CONTRACT_ADDRESS="0x0ECaDc44331509A486123E538A9B54447D109d70"
+PS C:\dev\acdi\project\give-4-forest-contract> $env:ADMIN_CONTRACT_ADDRESS="0x35e08235457394A1C50dF3C1641BD4996F2EBB5F"
+PS C:\dev\acdi\project\give-4-forest-contract> $env:EXCHANGE_RATE_PROVIDER_CONTRACT_ADDRESS="0x0BdfeC3D2EC961a9398DCA6BF77E0027e964Fc24"
+PS C:\dev\acdi\project\give-4-forest-contract> npm run rsk-testnet:deploy                                              
+
+> @acdi/give4forest-contract@2.0.0 rsk-testnet:deploy C:\dev\acdi\project\give-4-forest-contract
+> npm run compile && buidler deploy --network rskTestnet
+
+
+> @acdi/give4forest-contract@2.0.0 compile C:\dev\acdi\project\give-4-forest-contract
+> copy-files-from-to && buidler compile --force
+
+Reading copy instructions from file copy-files-from-to.cjson
+
+Starting copy operation in "default" mode: (overwrite option is on)
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/Admin.json to artifacts/Admin.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/ExchangeRateProvider.json to artifacts/ExchangeRateProvider.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/MoCStateMock.json to artifacts/MoCStateMock.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/RoCStateMock.json to artifacts/RoCStateMock.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/DocTokenMock.json to artifacts/DocTokenMock.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/RifTokenMock.json to artifacts/RifTokenMock.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/ACL.json to artifacts/ACL.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/ACLHelpers.json to artifacts/ACLHelpers.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/ACLSyntaxSugar.json to artifacts/ACLSyntaxSugar.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/Admin.json to artifacts/Admin.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/AppStorage.json to artifacts/AppStorage.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/AragonApp.json to artifacts/AragonApp.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/Autopetrified.json to artifacts/Autopetrified.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/ConversionHelpers.json to artifacts/ConversionHelpers.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/DocTokenMock.json to artifacts/DocTokenMock.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/EfemConstants.json to artifacts/EfemConstants.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/ERC20.json to artifacts/ERC20.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/EtherTokenConstant.json to artifacts/EtherTokenConstant.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/EVMScriptRegistryConstants.json to artifacts/EVMScriptRegistryConstants.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/EVMScriptRunner.json to artifacts/EVMScriptRunner.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/ExchangeRateProvider.json to artifacts/ExchangeRateProvider.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/IACL.json to artifacts/IACL.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/IACLOracle.json to artifacts/IACLOracle.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/IEVMScriptExecutor.json to artifacts/IEVMScriptExecutor.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/IEVMScriptRegistry.json to artifacts/IEVMScriptRegistry.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/IKernel.json to artifacts/IKernel.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/IKernelEvents.json to artifacts/IKernelEvents.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/IMoCState.json to artifacts/IMoCState.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/Initializable.json to artifacts/Initializable.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/IRoCState.json to artifacts/IRoCState.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/IsContract.json to artifacts/IsContract.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/IVaultRecoverable.json to artifacts/IVaultRecoverable.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/KernelAppIds.json to artifacts/KernelAppIds.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/KernelNamespaceConstants.json to artifacts/KernelNamespaceConstants.json      
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/MoCStateMock.json to artifacts/MoCStateMock.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/Petrifiable.json to artifacts/Petrifiable.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/ReentrancyGuard.json to artifacts/ReentrancyGuard.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/RifTokenMock.json to artifacts/RifTokenMock.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/RoCStateMock.json to artifacts/RoCStateMock.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/RoleConstants.json to artifacts/RoleConstants.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/SafeERC20.json to artifacts/SafeERC20.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/SafeMath.json to artifacts/SafeMath.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/TimeHelpers.json to artifacts/TimeHelpers.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/Uint256Helpers.json to artifacts/Uint256Helpers.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/UnstructuredStorage.json to artifacts/UnstructuredStorage.json
+ ✓ Copied [ utf8 ] node_modules/@acdi/efem-contract/artifacts/VaultRecoverable.json to artifacts/VaultRecoverable.json
+Compiling...
+
+
+@aragon/os/contracts/acl/IACL.sol:13:5: Warning: Functions in interfaces should be declared external.
+    function hasPermission(address who, address where, bytes32 what, bytes how) public view returns (bool);
+    ^-----------------------------------------------------------------------------------------------------^
+
+
+
+@aragon/os/contracts/evmscript/IEVMScriptRegistry.sol:24:5: Warning: Functions in interfaces should be declared external.
+    function getScriptExecutor(bytes script) public view returns (IEVMScriptExecutor);
+    ^--------------------------------------------------------------------------------^
+
+
+
+@aragon/os/contracts/common/VaultRecoverable.sol:49:34: Warning: Unused function parameter. Remove or comment out the variable name to silence this warning.
+    function allowRecoverability(address token) public view returns (bool) {
+                                 ^-----------^
+
+
+
+contracts/MilestoneLib.sol:77:9: Warning: Unused function parameter. Remove or comment out the variable name to silence this warning.       
+        uint256 _campaignId,
+        ^-----------------^
+
+
+
+contracts/MilestoneLib.sol:79:9: Warning: Unused function parameter. Remove or comment out the variable name to silence this warning.       
+        address _manager,
+        ^--------------^
+
+
+
+contracts/Crowdfunding.sol:582:43: Warning: Function declared as view, but this expression (potentially) modifies the state and thus requires non-payable (the default) or payable.
+        EntityLib.Entity storage entity = _getEntity(_id);
+                                          ^-------------^
+
+
+
+contracts/Crowdfunding.sol:583:34: Warning: Function declared as view, but this expression (potentially) modifies the state and thus requires non-payable (the default) or payable.
+        DacLib.Dac storage dac = _getDac(_id);
+                                 ^----------^
+
+
+
+contracts/Crowdfunding.sol:612:43: Warning: Function declared as view, but this expression (potentially) modifies the state and thus requires non-payable (the default) or payable.
+        EntityLib.Entity storage entity = _getEntity(_id);
+                                          ^-------------^
+
+
+
+contracts/Crowdfunding.sol:613:49: Warning: Function declared as view, but this expression (potentially) modifies the state and thus requires non-payable (the default) or payable.
+        CampaignLib.Campaign storage campaign = _getCampaign(_id);
+                                                ^---------------^
+
+
+
+contracts/Crowdfunding.sol:645:43: Warning: Function declared as view, but this expression (potentially) modifies the state and thus requires non-payable (the default) or payable.
+        EntityLib.Entity storage entity = _getEntity(_id);
+                                          ^-------------^
+
+
+
+contracts/Crowdfunding.sol:646:52: Warning: Function declared as view, but this expression (potentially) modifies the state and thus requires non-payable (the default) or payable.
+        MilestoneLib.Milestone storage milestone = _getMilestone(_id);
+                                                   ^----------------^
+
+
+
+contracts/Crowdfunding.sol:677:49: Warning: Function declared as view, but this expression (potentially) modifies the state and thus requires non-payable (the default) or payable.
+        ActivityLib.Activity storage activity = _getActivity(_id);
+                                                ^---------------^
+
+
+
+contracts/Crowdfunding.sol:704:49: Warning: Function declared as view, but this expression (potentially) modifies the state and thus requires non-payable (the default) or payable.
+        DonationLib.Donation storage donation = _getDonation(_id);
+                                                ^---------------^
+
+
+
+contracts/Crowdfunding.sol:764:5: Warning: Function state mutability can be restricted to view
+    function _getEntity(uint256 _id)
+    ^ (Relevant source part starts here and spans across multiple lines).
+
+
+
+contracts/Crowdfunding.sol:771:5: Warning: Function state mutability can be restricted to view
+    function _getDac(uint256 _id) private returns (DacLib.Dac storage) {
+    ^ (Relevant source part starts here and spans across multiple lines).
+
+
+
+contracts/Crowdfunding.sol:775:5: Warning: Function state mutability can be restricted to view
+    function _getCampaign(uint256 _id)
+    ^ (Relevant source part starts here and spans across multiple lines).
+
+
+
+contracts/Crowdfunding.sol:782:5: Warning: Function state mutability can be restricted to view
+    function _getMilestone(uint256 _id)
+    ^ (Relevant source part starts here and spans across multiple lines).
+
+
+
+contracts/Crowdfunding.sol:789:5: Warning: Function state mutability can be restricted to view
+    function _getActivity(uint256 _id)
+    ^ (Relevant source part starts here and spans across multiple lines).
+
+
+
+contracts/Crowdfunding.sol:796:5: Warning: Function state mutability can be restricted to view
+    function _getDonation(uint256 _id)
+    ^ (Relevant source part starts here and spans across multiple lines).
+
+
+
+contracts/DonationLib.sol:42:5: Warning: Function state mutability can be restricted to view
+    function isTokenEnabled(Data storage self, address _token)
+    ^ (Relevant source part starts here and spans across multiple lines).
+
+Compiled 43 contracts successfully
+All contracts have already been compiled, skipping compilation.
+2022-08-11T15:49:59.086Z
+Network: 31 rskTestnet.
+
+Aragon DAO
+-------------------------------------
+ - DAO: 0x0ECaDc44331509A486123E538A9B54447D109d70
+ - ACL: 0x8299EC1F9705ED97846769CA81F0dE45eac689eC
+
+Admin Contract
+-------------------------------------
+ - Admin: 0x35e08235457394A1C50dF3C1641BD4996F2EBB5F
+
+Exchange Rate Provider Contract
+-------------------------------------
+ - Exchange Rate Provider: 0x0BdfeC3D2EC961a9398DCA6BF77E0027e964Fc24
+
+Crowdfunding Contract
+-------------------------------------
+ Deploy Libraries
+  - Array Lib: 0xCcDc4B8b9d26f50C1f2a5E07903d6a764C059B85
+  - Entity Lib: 0x86ceE4159C9F3D42f19B5661551Ace433A556208
+  - Dac Lib: 0xf5375179e91117009D8030b6acbCAaeEcB69bBa9
+  - Campaign Lib: 0xa465dAC90E4EA2BC72e2B7051E5CCd1B299bB74B
+  - Milestone Lib: 0x7e5c377ECDDa00e682638E687Be7fFA8cEDa36aC
+  - Activity Lib: 0x75F40Ab737d1f2516225713010247Db196965B49
+  - Donation Lib: 0xb0DbD50d28b24c9088c15EeF400Ce19cC6a43BB4
+ Deploy Crowdfunding
+  - Crowdfunding Base: 0xD05602Df0234AD44e6f15595CeF82F1eb68A27Af
+  - Crowdfunding: 0x59C62063dDf860997cE34Ac7AB5f1C01CeF057fD
+
+Vault Contract
+-------------------------------------
+ Deploy Vault
+  - Vault Base: 0xFa87e9018bE029a4E25CD8333438ca2Dc794dBAC
+  - Vault: 0x7fF031228371e3dC861c9bBD02995a607A97408c
+
+Permisos
+-------------------------------------
+ - SET_EXCHANGE_RATE_PROVIDER_ROLE
+   - User: 0x41ba2e6eF76ABFd57fC0DD03e696c711EC4002Ca
+ - ENABLE_TOKEN_ROLE
+   - User: 0x41ba2e6eF76ABFd57fC0DD03e696c711EC4002Ca
+ - TRANSFER_ROLE
+   - Contract: 0x59C62063dDf860997cE34Ac7AB5f1C01CeF057fD
+
+Inicialización
+-------------------------------------
+ - Vault initialized
+ - Crowdfunding initialized
+PS C:\dev\acdi\project\give-4-forest-contract>
+
+```
+
 ## v1.2.0
 
 - @acdi/give4forests-dapp: [1.2.0](https://github.com/ACDI-Argentina/give-4-forest-dapp/releases/tag/1.2.0)
