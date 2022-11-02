@@ -2,9 +2,81 @@
 
 En esta sección de se listan las especificaciones de las versiones liberada. Las versiones son nonmbradas siguiendo la nomenclatura de [Semantic Versioning](https://semver.org/)
 
-## v2.1.0
+## v1.3.1
+
+### Smart contracts Mainnet
+
+```
+PS C:\dev\acdi\project\give-4-forest-contract> $env:BUIDLER_NETWORK="rskMainnet"
+PS C:\dev\acdi\project\give-4-forest-contract> $env:DAO_CONTRACT_ADDRESS="0x4FDaCd7A2E7734298fFf59eA11Df0Cb2B0bf3b70"      
+PS C:\dev\acdi\project\give-4-forest-contract> $env:ARRAY_LIB_ADDRESS="0x42224e9A29fcdc08cEeeA9bf168b20e5E7508DB3"
+PS C:\dev\acdi\project\give-4-forest-contract> $env:ENTITY_LIB_ADDRESS="0x10A02375bC381769F960DC94A44c07Fa82a116a4"        
+PS C:\dev\acdi\project\give-4-forest-contract> $env:DAC_LIB_ADDRESS="0xf69FdfE2Ca73137760C1840fF54B630b5a255836"
+PS C:\dev\acdi\project\give-4-forest-contract> $env:CAMPAIGN_LIB_ADDRESS="0xfa5788816467e2a8c882752275d3e06406525584"      
+PS C:\dev\acdi\project\give-4-forest-contract> $env:ACTIVITY_LIB_ADDRESS="0x760694a3f1280D7661E43d519A62D02E14A51b73"      
+PS C:\dev\acdi\project\give-4-forest-contract> $env:DONATION_LIB_ADDRESS="0x53ED4A2031CeAFC562eEFDD4D5FD94be3fB2294f"      
+PS C:\dev\acdi\project\give-4-forest-contract> node .\scripts\upgrade-v1.3.1.js
+Upgrade v1.3.1
+ - BUIDLER_NETWORK: rskMainnet
+ - DAO_CONTRACT_ADDRESS: 0x4FDaCd7A2E7734298fFf59eA11Df0Cb2B0bf3b70
+ - ARRAY_LIB_ADDRESS: 0x42224e9A29fcdc08cEeeA9bf168b20e5E7508DB3   
+ - ENTITY_LIB_ADDRESS: 0x10A02375bC381769F960DC94A44c07Fa82a116a4  
+ - DAC_LIB_ADDRESS: 0xf69FdfE2Ca73137760C1840fF54B630b5a255836     
+ - CAMPAIGN_LIB_ADDRESS: 0xfa5788816467e2a8c882752275d3e06406525584
+ - ACTIVITY_LIB_ADDRESS: 0x760694a3f1280D7661E43d519A62D02E14A51b73
+ - DONATION_LIB_ADDRESS: 0x53ED4A2031CeAFC562eEFDD4D5FD94be3fB2294f
+Crowdfunding compile
+All contracts have already been compiled, skipping compilation.
+MilestoneLib deploy
+ - MilestoneLib address: 0x1fb498aBc9A79776d37BBA9C03751b3b3C37876E
+Crowdfunding deploy
+ - Crowdfunding Base: 0x850b599089246f3661461c78A9604068a7607c30
+ - Upgrade app
+   - DAO Address: 0x4FDaCd7A2E7734298fFf59eA11Df0Cb2B0bf3b70
+   - Namespace: 0xf1f3eb40f5bc1ad1344716ced8b8a0431d840b5783aea1fd01786bc26f35ac0f
+   - App Id: 0x8e3a5a90ba59317972391d471e3bd5c0381e447d021dd00abc484650b2a4079f
+   - App Address: 0x850b599089246f3661461c78A9604068a7607c30
+PS C:\dev\acdi\project\give-4-forest-contract>
+```
 
 ### Smart contracts Testnet
+
+```
+PS C:\dev\acdi\project\give-4-forest-contract> $env:BUIDLER_NETWORK="rskTestnet"
+PS C:\dev\acdi\project\give-4-forest-contract> $env:DAO_CONTRACT_ADDRESS="0x0ECaDc44331509A486123E538A9B54447D109d70"
+PS C:\dev\acdi\project\give-4-forest-contract> $env:ARRAY_LIB_ADDRESS="0xCcDc4B8b9d26f50C1f2a5E07903d6a764C059B85"
+PS C:\dev\acdi\project\give-4-forest-contract> $env:ENTITY_LIB_ADDRESS="0x86ceE4159C9F3D42f19B5661551Ace433A556208"
+PS C:\dev\acdi\project\give-4-forest-contract> $env:DAC_LIB_ADDRESS="0xf5375179e91117009D8030b6acbCAaeEcB69bBa9"
+PS C:\dev\acdi\project\give-4-forest-contract> $env:CAMPAIGN_LIB_ADDRESS="0xa465dAC90E4EA2BC72e2B7051E5CCd1B299bB74B"
+PS C:\dev\acdi\project\give-4-forest-contract> $env:ACTIVITY_LIB_ADDRESS="0x75F40Ab737d1f2516225713010247Db196965B49"
+PS C:\dev\acdi\project\give-4-forest-contract> $env:DONATION_LIB_ADDRESS="0xb0DbD50d28b24c9088c15EeF400Ce19cC6a43BB4"
+PS C:\dev\acdi\project\give-4-forest-contract> node .\scripts\upgrade-v1.3.1.js
+Upgrade v1.3.1
+ - BUIDLER_NETWORK: rskTestnet
+ - DAO_CONTRACT_ADDRESS: 0x0ECaDc44331509A486123E538A9B54447D109d70
+ - ARRAY_LIB_ADDRESS: 0xCcDc4B8b9d26f50C1f2a5E07903d6a764C059B85   
+ - ENTITY_LIB_ADDRESS: 0x86ceE4159C9F3D42f19B5661551Ace433A556208  
+ - DAC_LIB_ADDRESS: 0xf5375179e91117009D8030b6acbCAaeEcB69bBa9     
+ - CAMPAIGN_LIB_ADDRESS: 0xa465dAC90E4EA2BC72e2B7051E5CCd1B299bB74B
+ - ACTIVITY_LIB_ADDRESS: 0x75F40Ab737d1f2516225713010247Db196965B49
+ - DONATION_LIB_ADDRESS: 0xb0DbD50d28b24c9088c15EeF400Ce19cC6a43BB4
+Crowdfunding compile
+All contracts have already been compiled, skipping compilation.
+MilestoneLib deploy
+ - MilestoneLib address: 0x5621699772D5d3Af30E3FEDFdC11F87209F31511
+Crowdfunding deploy
+ - Crowdfunding Base: 0xCaC86EB3654E2d5ae19b5BBd169D7A4cf237C5cc
+ - Upgrade app
+   - DAO Address: 0x0ECaDc44331509A486123E538A9B54447D109d70
+   - Namespace: 0xf1f3eb40f5bc1ad1344716ced8b8a0431d840b5783aea1fd01786bc26f35ac0f
+   - App Id: 0x8e3a5a90ba59317972391d471e3bd5c0381e447d021dd00abc484650b2a4079f
+   - App Address: 0xCaC86EB3654E2d5ae19b5BBd169D7A4cf237C5cc
+PS C:\dev\acdi\project\give-4-forest-contract>
+```
+
+## v1.3.0 (se acomoda la versión a partir de aquí)
+
+### Smart contracts Mainnet
 
 ```
 PS C:\dev\acdi\project\give-4-forest-contract> $env:BUIDLER_NETWORK="rskMainnet"
